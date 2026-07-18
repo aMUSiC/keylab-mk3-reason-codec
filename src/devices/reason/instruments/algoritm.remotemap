@@ -1,0 +1,82 @@
+Scope	Propellerhead Software	se.propellerheads.Algoritm
+Define Group	Page	Op1	Op2	Op3	Op4	Op5	Op6	Op7	Inactive
+Define Group	Page2	Op8	Op9	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Algoritm"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Op1
+Map	select_device_page_2		Page=Op2
+Map	select_device_page_3		Page=Op3
+Map	select_device_page_4		Page=Op4
+Map	select_device_page_5		Page=Op5
+Map	select_device_page_6		Page=Op6
+Map	select_device_page_7		Page=Op7
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Op8
+Map	select_device_page2_2		Page2=Op9
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Reverb Decay			Op1
+Map	device_encoder_2		Reverb Size			Op1
+Map	device_encoder_3		Reverb Damp			Op1
+Map	device_encoder_4		Reverb Early Reflections			Op1
+Map	device_encoder_5		Reverb Amount			Op1
+Map	device_encoder_6		Feedback			Op1
+Map	device_encoder_7		Level 1			Op1
+Map	device_encoder_8		Master			Op1
+Map	fader_1		Attack 1			Op1
+Map	fader_2		Decay 1			Op1
+Map	fader_3		Sustain 1			Op1
+Map	fader_4		Release 1			Op1
+
+Map	device_encoder_7		Level 2			Op2
+Map	fader_1		Attack 2			Op2
+Map	fader_2		Decay 2			Op2
+Map	fader_3		Sustain 2			Op2
+Map	fader_4		Release 2			Op2
+
+Map	device_encoder_7		Level 3			Op3
+Map	fader_1		Attack 3			Op3
+Map	fader_2		Decay 3			Op3
+Map	fader_3		Sustain 3			Op3
+Map	fader_4		Release 3			Op3
+
+Map	device_encoder_7		Level 4			Op4
+Map	fader_1		Attack 4			Op4
+Map	fader_2		Decay 4			Op4
+Map	fader_3		Sustain 4			Op4
+Map	fader_4		Release 4			Op4
+
+Map	device_encoder_7		Level 5			Op5
+Map	fader_1		Attack 5			Op5
+Map	fader_2		Decay 5			Op5
+Map	fader_3		Sustain 5			Op5
+Map	fader_4		Release 5			Op5
+
+Map	device_encoder_7		Level 6			Op6
+Map	fader_1		Attack 6			Op6
+Map	fader_2		Decay 6			Op6
+Map	fader_3		Sustain 6			Op6
+Map	fader_4		Release 6			Op6
+
+Map	device_encoder_7		Level 7			Op7
+Map	fader_1		Attack 7			Op7
+Map	fader_2		Decay 7			Op7
+Map	fader_3		Sustain 7			Op7
+Map	fader_4		Release 7			Op7
+
+Map	device_encoder_7		Level 8			Op8
+Map	fader_1		Attack 8			Op8
+Map	fader_2		Decay 8			Op8
+Map	fader_3		Sustain 8			Op8
+Map	fader_4		Release 8			Op8
+
+Map	device_encoder_7		Level 9			Op9
+Map	fader_1		Attack 9			Op9
+Map	fader_2		Decay 9			Op9
+Map	fader_3		Sustain 9			Op9
+Map	fader_4		Release 9			Op9

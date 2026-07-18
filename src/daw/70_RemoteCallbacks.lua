@@ -9,11 +9,11 @@ function remote_init(manufacturer, model)
 	build_local_momentary_led_map()
 end
 
--- Probes MIDI ports to find a KeyLab 88 mk3 DAW port pair by sending a standard
+-- Probes MIDI ports to find a KeyLab mk3 DAW port pair by sending a standard
 -- identity request and matching Arturia's identity reply.
 function remote_probe(manufacturer, model, prober)
 	assert(manufacturer == "Arturia")
-	assert(model == "KeyLab 88 mk3 DAW")
+	assert(model == "KeyLab 88 mk3 DAW" or model == "KeyLab 61 mk3 DAW")
 
 	local request_events = {
 		remote.make_midi("f0 7e 7f 06 01 f7")

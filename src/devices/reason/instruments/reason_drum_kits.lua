@@ -1,0 +1,13 @@
+["Reason Drum Kits"] = {
+		[1] = "Kick",
+		[2] = "Snare",
+		[3] = "Toms",
+		[4] = "HiHat",
+		[5] = "Ride",
+		[6] = "Crash1",
+		[7] = "Crash2",
+		[8] = "Tamb",
+		[9] = "Cross",
+		[10] = "Other",
+		[11] = "All",
+	},

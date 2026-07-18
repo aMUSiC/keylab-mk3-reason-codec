@@ -23,9 +23,9 @@ This project provides:
 
 This codec is designed for the **Arturia KeyLab mk3 family**.
 
-It has been developed primarily against the **KeyLab 88 mk3**, but it should work with the other KeyLab mk3 models as well.
+It has been developed primarily against the **KeyLab 88 mk3** and includes dedicated **KeyLab 61 mk3** DAW and MIDI definitions.
 
-If you are **not** using the 88-key model, Reason may not always auto-detect it exactly the same way. In that case, you will probably need to **manually add the control surface** in Reasonâ€™s preferences.
+If Reason does not auto-detect your model correctly, manually add the matching 61- or 88-key control surface in Reasonâ€™s preferences.
 
 ## Important note about Arturia VST plugins
 
@@ -96,7 +96,7 @@ If it does **not** auto-detect correctly, especially on non-88 mk3 models:
 1. Click **Add Manually**
 2. Choose:
    - **Manufacturer:** Arturia
-   - **Model:** KeyLab 88 mk3 DAW
+   - **Model:** KeyLab 61 mk3 DAW or KeyLab 88 mk3 DAW
 3. Assign the correct **DAW-mode MIDI input/output ports**
 
 ---
@@ -134,7 +134,7 @@ This is especially relevant for utility devices that do not normally feel like â
 ## Known limitations
 
 - Arturia VST plugins can interfere with this codec and break integration
-- non-88 mk3 models may require manual setup in Reason
+- KeyLab mk3 models may require manual setup if Reason cannot distinguish the family-level identity response
 - third-party Rack Extensions and VST mappings are not guaranteed in the initial release
 - some devices expose very large remote surfaces, so mappings are intentionally curated rather than exhaustive
 - As Keylab Mk3 no longer includes the additional buttons under the faders, a lot of remote button functionality has been assigned to faders instead.
@@ -149,6 +149,7 @@ This is especially relevant for utility devices that do not normally feel like â
 src/
   daw/
     ... fixed codec source files ...
+    KeyLab 61 mk3 DAW.base.remotemap
     KeyLab 88 mk3 DAW.base.remotemap
 
   midi/

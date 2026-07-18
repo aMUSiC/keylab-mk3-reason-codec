@@ -1,0 +1,130 @@
+Scope	Propellerhead Software	se.propellerheads.RDK
+Define Group	Page	Kick	Snare	Toms	HiHat	Ride	Crash1	Crash2	Inactive
+Define Group	Page2	Tamb	Cross	Other	All	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Reason Drum Kits"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Kick
+Map	select_device_page_2		Page=Snare
+Map	select_device_page_3		Page=Toms
+Map	select_device_page_4		Page=HiHat
+Map	select_device_page_5		Page=Ride
+Map	select_device_page_6		Page=Crash1
+Map	select_device_page_7		Page=Crash2
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Tamb
+Map	select_device_page2_2		Page2=Cross
+Map	select_device_page2_3		Page2=Other
+Map	select_device_page2_4		Page2=All
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		bd_pitch			Kick
+Map	device_encoder_2		bd_eq_ls_freq			Kick
+Map	device_encoder_3		bd_eq_ls_gain			Kick
+Map	device_encoder_4		bd_eq_peak_freq			Kick
+Map	device_encoder_5		bd_eq_peak_q			Kick
+Map	device_encoder_6		bd_eq_peak_gain			Kick
+Map	device_encoder_7		bd_eq_hs_freq			Kick
+Map	device_encoder_8		bd_eq_hs_gain			Kick
+Map	fader_1		bd_mix_vol			Kick
+Map	fader_2		sd_mix_vol			Kick
+Map	fader_3		tm_mix_vol			Kick
+Map	fader_4		hh_mix_vol			Kick
+Map	fader_5		oh_mix_vol			Kick
+Map	fader_6		am_mix_vol			Kick
+Map	fader_7		mst_rvb_ret			Kick
+Map	fader_8		mst_mix_vol			Kick
+
+Map	device_encoder_1		sd_pitch			Snare
+Map	device_encoder_2		sd_eq_ls_freq			Snare
+Map	device_encoder_3		sd_eq_ls_gain			Snare
+Map	device_encoder_4		sd_eq_peak_freq			Snare
+Map	device_encoder_5		sd_eq_peak_q			Snare
+Map	device_encoder_6		sd_eq_peak_gain			Snare
+Map	device_encoder_7		sd_eq_hs_freq			Snare
+Map	device_encoder_8		sd_eq_hs_gain			Snare
+
+Map	device_encoder_1		tm_pitch			Toms
+Map	device_encoder_2		tm_eq_ls_freq			Toms
+Map	device_encoder_3		tm_eq_ls_gain			Toms
+Map	device_encoder_4		tm_eq_peak_freq			Toms
+Map	device_encoder_5		tm_eq_peak_q			Toms
+Map	device_encoder_6		tm_eq_peak_gain			Toms
+Map	device_encoder_7		tm_eq_hs_freq			Toms
+Map	device_encoder_8		tm_eq_hs_gain			Toms
+
+Map	device_encoder_1		hh_pitch			HiHat
+Map	device_encoder_2		hh_eq_ls_freq			HiHat
+Map	device_encoder_3		hh_eq_ls_gain			HiHat
+Map	device_encoder_4		hh_eq_peak_freq			HiHat
+Map	device_encoder_5		hh_eq_peak_q			HiHat
+Map	device_encoder_6		hh_eq_peak_gain			HiHat
+Map	device_encoder_7		hh_eq_hs_freq			HiHat
+Map	device_encoder_8		hh_eq_hs_gain			HiHat
+
+Map	device_encoder_1		rd_pitch			Ride
+Map	device_encoder_2		rd_eq_ls_freq			Ride
+Map	device_encoder_3		rd_eq_ls_gain			Ride
+Map	device_encoder_4		rd_eq_peak_freq			Ride
+Map	device_encoder_5		rd_eq_peak_q			Ride
+Map	device_encoder_6		rd_eq_peak_gain			Ride
+Map	device_encoder_7		rd_eq_hs_freq			Ride
+Map	device_encoder_8		rd_eq_hs_gain			Ride
+
+Map	device_encoder_1		cr1_pitch			Crash1
+Map	device_encoder_2		cr1_eq_ls_freq			Crash1
+Map	device_encoder_3		cr1_eq_ls_gain			Crash1
+Map	device_encoder_4		cr1_eq_peak_freq			Crash1
+Map	device_encoder_5		cr1_eq_peak_q			Crash1
+Map	device_encoder_6		cr1_eq_peak_gain			Crash1
+Map	device_encoder_7		cr1_eq_hs_freq			Crash1
+Map	device_encoder_8		cr1_eq_hs_gain			Crash1
+
+Map	device_encoder_1		cr2_pitch			Crash2
+Map	device_encoder_2		cr2_eq_ls_freq			Crash2
+Map	device_encoder_3		cr2_eq_ls_gain			Crash2
+Map	device_encoder_4		cr2_eq_peak_freq			Crash2
+Map	device_encoder_5		cr2_eq_peak_q			Crash2
+Map	device_encoder_6		cr2_eq_peak_gain			Crash2
+Map	device_encoder_7		cr2_eq_hs_freq			Crash2
+Map	device_encoder_8		cr2_eq_hs_gain			Crash2
+
+Map	device_encoder_1		tb_level			Tamb
+Map	device_encoder_2		tb_eq_ls_freq			Tamb
+Map	device_encoder_3		tb_eq_ls_gain			Tamb
+Map	device_encoder_4		tb_eq_peak_freq			Tamb
+Map	device_encoder_5		tb_eq_peak_q			Tamb
+Map	device_encoder_6		tb_eq_peak_gain			Tamb
+Map	device_encoder_7		tb_eq_hs_freq			Tamb
+Map	device_encoder_8		tb_eq_hs_gain			Tamb
+
+Map	device_encoder_1		clfs_level			Cross
+Map	device_encoder_2		clfs_eq_ls_freq			Cross
+Map	device_encoder_3		clfs_eq_ls_gain			Cross
+Map	device_encoder_4		clfs_eq_peak_freq			Cross
+Map	device_encoder_5		clfs_eq_peak_q			Cross
+Map	device_encoder_6		clfs_eq_peak_gain			Cross
+Map	device_encoder_7		clfs_eq_hs_freq			Cross
+Map	device_encoder_8		clfs_eq_hs_gain			Cross
+
+Map	device_encoder_1		oh_mix_width			Other
+Map	device_encoder_2		oh_eq_ls_freq			Other
+Map	device_encoder_3		oh_eq_ls_gain			Other
+Map	device_encoder_4		oh_eq_peak_freq			Other
+Map	device_encoder_5		oh_eq_peak_q			Other
+Map	device_encoder_6		oh_eq_peak_gain			Other
+Map	device_encoder_7		oh_eq_hs_freq			Other
+Map	device_encoder_8		oh_eq_hs_gain			Other
+
+Map	device_encoder_1		am_mix_width			All
+Map	device_encoder_2		am_eq_ls_freq			All
+Map	device_encoder_3		am_eq_ls_gain			All
+Map	device_encoder_4		am_eq_peak_freq			All
+Map	device_encoder_5		am_eq_peak_q			All
+Map	device_encoder_6		am_eq_peak_gain			All
+Map	device_encoder_7		am_eq_hs_freq			All
+Map	device_encoder_8		am_eq_hs_gain			All

@@ -1,6 +1,6 @@
 -- ===== BEGIN 00_Header.lua =====
 --[[
-	Surface:	Arturia KeyLab 88 mk3 - DAW
+	Surface:	Arturia KeyLab mk3 - DAW
 	Developer:	Sotiris "aMUSiC" Varotsis
 	Version:	1.0
 	Date:		2026/04/09
@@ -493,14 +493,14 @@ Ripley = {
 		[8] = "Mix",
 	},
 
-["RV-7"] = {
-		[1] = "Main",
-	},
-
 ["RV7000"] = {
 		[1] = "Main",
 		[2] = "Soft 1-4",
 		[3] = "Soft 5-8",
+	},
+
+["RV-7"] = {
+		[1] = "Main",
 	},
 
 ["Scream 4"] = {
@@ -548,11 +548,38 @@ Synchronous = {
 		[1] = "Main",
 	},
 
+["Algoritm"] = {
+		[1] = "Op1",
+		[2] = "Op2",
+		[3] = "Op3",
+		[4] = "Op4",
+		[5] = "Op5",
+		[6] = "Op6",
+		[7] = "Op7",
+		[8] = "Op8",
+		[9] = "Op9",
+	},
+
 Combinator = {
 		[1] = "Macros 1",
 		[2] = "Macros 2",
 		[3] = "Macros 3",
 		[4] = "Macros 4",
+	},
+
+["Complex-1"] = {
+		[1] = "ComplexOsc",
+		[2] = "AnalogOsc",
+		[3] = "Filter",
+		[4] = "LPG",
+		[5] = "Env/LFO",
+		[6] = "Shaper",
+		[7] = "Comb",
+		[8] = "Mix/Amp",
+		[9] = "Noise",
+		[10] = "Clock/Seq",
+		[11] = "Function",
+		[12] = "Global/FX",
 	},
 
 ["Dr.OctoRex"] = {
@@ -593,6 +620,11 @@ Europa = {
 		[19] = "EQ/Comp",
 		[20] = "Reverb",
 		[21] = "Global",
+	},
+
+["Friktion"] = {
+		[1] = "Bow",
+		[2] = "Pluck",
 	},
 
 Grain = {
@@ -664,6 +696,20 @@ Kong = {
 		[21] = "Global",
 	},
 
+["Layers"] = {
+		[1] = "LayerA",
+		[2] = "LayerB",
+		[3] = "LayerC",
+		[4] = "LayerD",
+	},
+
+["Layers Wave"] = {
+		[1] = "LayerA",
+		[2] = "LayerB",
+		[3] = "LayerC",
+		[4] = "LayerD",
+	},
+
 Malstrom = {
 		[1] = "Osc A",
 		[2] = "Osc B",
@@ -692,11 +738,6 @@ Monotone = {
 		[5] = "Global",
 	},
 
-["NN-XT"] = {
-		[1] = "Filter",
-		[2] = "Amp/Mod",
-	},
-
 ["NN19"] = {
 		[1] = "Osc",
 		[2] = "Filter",
@@ -705,12 +746,30 @@ Monotone = {
 		[5] = "Wheel",
 	},
 
+["NN-XT"] = {
+		[1] = "Filter",
+		[2] = "Amp/Mod",
+	},
+
+["Objekt"] = {
+		[1] = "Main",
+	},
+
+["Osmium"] = {
+		[1] = "Main",
+	},
+
 Pangea = {
 		[1] = "Sample",
 		[2] = "Filter",
 		[3] = "Amp",
 		[4] = "FX",
 		[5] = "Wheel",
+	},
+
+["Parsec 2"] = {
+		[1] = "EngineA",
+		[2] = "EngineB",
 	},
 
 ["Polytone"] = {
@@ -725,11 +784,36 @@ Pangea = {
 		[9] = "Wheel",
 	},
 
+["Processed Pianos"] = {
+		[1] = "Acoustic",
+		[2] = "Bass",
+		[3] = "Cinematic",
+	},
+
+["Radical Keys"] = {
+		[1] = "Main",
+		[2] = "FX",
+	},
+
 ["Radical Piano"] = {
 		[1] = "Tone",
 		[2] = "Space",
 		[3] = "Keys",
 		[4] = "Global",
+	},
+
+["Reason Drum Kits"] = {
+		[1] = "Kick",
+		[2] = "Snare",
+		[3] = "Toms",
+		[4] = "HiHat",
+		[5] = "Ride",
+		[6] = "Crash1",
+		[7] = "Crash2",
+		[8] = "Tamb",
+		[9] = "Cross",
+		[10] = "Other",
+		[11] = "All",
 	},
 
 Redrum = {
@@ -756,6 +840,15 @@ Rytmik = {
 		[8] = "Master",
 	},
 
+["Scenic Hybrid"] = {
+		[1] = "EngineA",
+		[2] = "EngineB",
+		[3] = "FilterA",
+		[4] = "FilterB",
+		[5] = "ReverbA",
+		[6] = "ReverbB",
+	},
+
 SubTractor = {
 		[1] = "Osc 1",
 		[2] = "Osc 2",
@@ -776,6 +869,18 @@ Thor = {
 		[6] = "Filt 3",
 		[7] = "Env/LFO",
 		[8] = "FX/Seq",
+	},
+
+["Umpf Club Drums"] = {
+		[1] = "Filter",
+		[2] = "Vol/Pan",
+		[3] = "Hold/Rel",
+	},
+
+["Umpf Retro Beats"] = {
+		[1] = "Filter",
+		[2] = "Vol/Pan",
+		[3] = "Hold/Rel",
 	},
 
 ["Beat Map"] = {
@@ -2491,11 +2596,11 @@ function remote_init(manufacturer, model)
 	build_local_momentary_led_map()
 end
 
--- Probes MIDI ports to find a KeyLab 88 mk3 DAW port pair by sending a standard
+-- Probes MIDI ports to find a KeyLab mk3 DAW port pair by sending a standard
 -- identity request and matching Arturia's identity reply.
 function remote_probe(manufacturer, model, prober)
 	assert(manufacturer == "Arturia")
-	assert(model == "KeyLab 88 mk3 DAW")
+	assert(model == "KeyLab 88 mk3 DAW" or model == "KeyLab 61 mk3 DAW")
 
 	local request_events = {
 		remote.make_midi("f0 7e 7f 06 01 f7")

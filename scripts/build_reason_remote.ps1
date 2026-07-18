@@ -265,6 +265,13 @@ $dawBuild = Build-OneCodec `
     -OutputMapRelative ".\dist\Remote\Maps\Arturia\KeyLab 88 mk3 DAW.remotemap" `
     -IsMidiBuild:$false
 
+$daw61Build = Build-OneCodec `
+    -SourceRootRelative ".\src\daw" `
+    -OutputFileRelative ".\dist\Remote\Codecs\Lua Codecs\Arturia\KeyLab 61 mk3 DAW.lua" `
+    -MapTemplateRelative ".\src\daw\KeyLab 61 mk3 DAW.base.remotemap" `
+    -OutputMapRelative ".\dist\Remote\Maps\Arturia\KeyLab 61 mk3 DAW.remotemap" `
+    -IsMidiBuild:$false
+
 $midiBuild = Build-OneCodec `
     -SourceRootRelative ".\src\midi" `
     -OutputFileRelative ".\dist\Remote\Codecs\Lua Codecs\Arturia\KeyLab 88 mk3 MIDI.lua" `
@@ -272,4 +279,11 @@ $midiBuild = Build-OneCodec `
     -OutputMapRelative "" `
     -IsMidiBuild:$true
 
-Deploy-AllArtifacts -Builds @($dawBuild, $midiBuild)
+$midi61Build = Build-OneCodec `
+    -SourceRootRelative ".\src\midi" `
+    -OutputFileRelative ".\dist\Remote\Codecs\Lua Codecs\Arturia\KeyLab 61 mk3 MIDI.lua" `
+    -MapTemplateRelative "" `
+    -OutputMapRelative "" `
+    -IsMidiBuild:$true
+
+Deploy-AllArtifacts -Builds @($dawBuild, $daw61Build, $midiBuild, $midi61Build)

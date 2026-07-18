@@ -1,0 +1,63 @@
+Scope	Propellerhead Software	se.propellerheads.ProcessedPianos
+Define Group	Page	Acoustic	Bass	Cinematic	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Processed Pianos"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Acoustic
+Map	select_device_page_2		Page=Bass
+Map	select_device_page_3		Page=Cinematic
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Mic_A_DryLevel			Acoustic
+Map	device_encoder_2		Mic_A_FXLevel			Acoustic
+Map	device_encoder_3		Mic_A_Attack			Acoustic
+Map	device_encoder_4		Mic_A_LowCut			Acoustic
+Map	device_encoder_5		Mic_A_HiCut			Acoustic
+Map	device_encoder_6		Mic_A_StereoWidth			Acoustic
+Map	device_encoder_7		Mic_A_EchoAmount			Acoustic
+Map	device_encoder_8		Mic_A_ReverbAmount			Acoustic
+Map	fader_1		LoFi_SampleRate			Acoustic
+Map	fader_2		LoFi_BitDepth			Acoustic
+Map	fader_3		Filter_Frequency			Acoustic
+Map	fader_4		Filter_Resonance			Acoustic
+Map	fader_5		Treble			Acoustic
+Map	fader_6		Bass			Acoustic
+Map	fader_7		InsertEchoAmount			Acoustic
+Map	fader_8		InsertReverbAmount			Acoustic
+
+Map	device_encoder_1		Mic_B_DryLevel			Bass
+Map	device_encoder_2		Mic_B_FXLevel			Bass
+Map	device_encoder_3		Mic_B_Attack			Bass
+Map	device_encoder_4		Mic_B_LowCut			Bass
+Map	device_encoder_5		Mic_B_HiCut			Bass
+Map	device_encoder_6		Mic_B_StereoWidth			Bass
+Map	device_encoder_7		Mic_B_EchoAmount			Bass
+Map	device_encoder_8		Mic_B_ReverbAmount			Bass
+Map	fader_1		Echo_Synced_Time			Bass
+Map	fader_2		Echo_Feedback_Amount			Bass
+Map	fader_3		Echo_Feedback_Saturation			Bass
+Map	fader_4		Echo_Level			Bass
+Map	fader_5		Reverb_Time			Bass
+Map	fader_6		Reverb_LoDamp			Bass
+Map	fader_7		Reverb_Shimmer			Bass
+Map	fader_8		Reverb_Level			Bass
+
+Map	device_encoder_1		Mic_C_DryLevel			Cinematic
+Map	device_encoder_2		Mic_C_FXLevel			Cinematic
+Map	device_encoder_3		Mic_C_Attack			Cinematic
+Map	device_encoder_4		Mic_C_LowCut			Cinematic
+Map	device_encoder_5		Mic_C_HiCut			Cinematic
+Map	device_encoder_6		Mic_C_StereoWidth			Cinematic
+Map	device_encoder_7		Mic_C_EchoAmount			Cinematic
+Map	device_encoder_8		Mic_C_ReverbAmount			Cinematic
+Map	fader_1		EQ_LowGain			Cinematic
+Map	fader_2		EQ_LoMidGain			Cinematic
+Map	fader_3		EQ_HiMidGain			Cinematic
+Map	fader_4		EQ_HiGain			Cinematic
+Map	fader_5		EQ_LowFreq			Cinematic
+Map	fader_6		EQ_LoMidFreq			Cinematic
+Map	fader_7		EQ_HiMidFreq			Cinematic
+Map	fader_8		EQ_HiFreq			Cinematic

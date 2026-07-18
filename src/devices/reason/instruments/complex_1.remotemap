@@ -1,0 +1,147 @@
+Scope	Propellerhead Software	se.propellerheads.Complex
+Define Group	Page	ComplexOsc	AnalogOsc	Filter	LPG	Env/LFO	Shaper	Comb	Inactive
+Define Group	Page2	Mix/Amp	Noise	Clock/Seq	Function	Global/FX	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Complex-1"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=ComplexOsc
+Map	select_device_page_2		Page=AnalogOsc
+Map	select_device_page_3		Page=Filter
+Map	select_device_page_4		Page=LPG
+Map	select_device_page_5		Page=Env/LFO
+Map	select_device_page_6		Page=Shaper
+Map	select_device_page_7		Page=Comb
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Mix/Amp
+Map	select_device_page2_2		Page2=Noise
+Map	select_device_page2_3		Page2=Clock/Seq
+Map	select_device_page2_4		Page2=Function
+Map	select_device_page2_5		Page2=Global/FX
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Osc 1 Wave			ComplexOsc
+Map	device_encoder_2		Osc 1 Pitch			ComplexOsc
+Map	device_encoder_3		Osc 1 Tune			ComplexOsc
+Map	device_encoder_4		Osc 1 Shape			ComplexOsc
+Map	device_encoder_5		Osc 2 Wave			ComplexOsc
+Map	device_encoder_6		Osc 2 Pitch			ComplexOsc
+Map	device_encoder_7		Osc 2 Tune			ComplexOsc
+Map	device_encoder_8		Osc 2 Shape			ComplexOsc
+Map	fader_1		Osc 1 Pitch Amt			ComplexOsc
+Map	fader_2		Osc 1 Shape Amt			ComplexOsc
+Map	fader_3		Osc 1 FM Amt			ComplexOsc
+Map	fader_4		Osc 1 AM Amt			ComplexOsc
+Map	fader_5		Osc 2 Pitch Amt			ComplexOsc
+Map	fader_6		Osc 2 Shape Amt			ComplexOsc
+Map	fader_7		Osc 2 FM Amt			ComplexOsc
+Map	fader_8		Osc 2 AM Amt			ComplexOsc
+
+Map	device_encoder_1		Osc 3 Range			AnalogOsc
+Map	device_encoder_2		Osc 3 Pitch			AnalogOsc
+Map	device_encoder_3		Osc 3 Shape			AnalogOsc
+Map	device_encoder_4		Osc 3 Pitch Amt1			AnalogOsc
+Map	device_encoder_5		Osc 3 Pitch Amt2			AnalogOsc
+Map	device_encoder_6		Osc 3 Shape Amt			AnalogOsc
+Map	device_encoder_7		Osc Mix			AnalogOsc
+Map	device_encoder_8		Osc Mix Amt			AnalogOsc
+Map	fader_1		Osc Sync			AnalogOsc
+Map	fader_2		Osc1 To Osc2 FM			AnalogOsc
+Map	fader_3		Osc1 To Osc2 AM			AnalogOsc
+
+Map	device_encoder_1		Filter Freq			Filter
+Map	device_encoder_2		Filter Reso			Filter
+Map	device_encoder_3		Filter Drive			Filter
+Map	device_encoder_4		Filter FM Amt			Filter
+Map	device_encoder_5		Filter Freq Amt1			Filter
+Map	device_encoder_6		Filter Freq Amt2			Filter
+Map	device_encoder_7		Filter Reso Amt			Filter
+
+Map	device_encoder_1		LPG1 Attack			LPG
+Map	device_encoder_2		LPG 1 Release			LPG
+Map	device_encoder_3		LPG 1 Filter			LPG
+Map	device_encoder_4		LPG 1 Attack Amt			LPG
+Map	device_encoder_5		LPG 1 Release Amt			LPG
+Map	device_encoder_6		LPG 2 Attack			LPG
+Map	device_encoder_7		LPG 2 Release			LPG
+Map	device_encoder_8		LPG 2 Filter			LPG
+Map	fader_1		LPG 2 Attack Amt			LPG
+Map	fader_2		LPG 2 Release Amt			LPG
+
+Map	device_encoder_1		Attack			Env/LFO
+Map	device_encoder_2		Decay			Env/LFO
+Map	device_encoder_3		Sustain			Env/LFO
+Map	device_encoder_4		Release			Env/LFO
+Map	device_encoder_5		LFO Wave			Env/LFO
+Map	device_encoder_6		LFO Rate			Env/LFO
+Map	device_encoder_7		LFO Rate Amt			Env/LFO
+Map	fader_1		Retrig			Env/LFO
+
+Map	device_encoder_1		Shaper Type			Shaper
+Map	device_encoder_2		Shaper Drive			Shaper
+Map	device_encoder_3		Shaper Sym			Shaper
+Map	device_encoder_4		Shaper Drive Amt			Shaper
+Map	device_encoder_5		Shaper Sym Amt			Shaper
+
+Map	device_encoder_1		Comb Gain			Comb
+Map	device_encoder_2		Comb Pitch			Comb
+Map	device_encoder_3		Comb Pitch Amt			Comb
+Map	device_encoder_4		Comb FB			Comb
+Map	device_encoder_5		Comb FB Amt			Comb
+Map	device_encoder_6		Comb Freq			Comb
+Map	device_encoder_7		Comb Freq Amt			Comb
+Map	device_encoder_8		Comb Peak			Comb
+Map	fader_1		Comb Peak Amt			Comb
+Map	fader_2		Comb DryWet			Comb
+Map	fader_3		Comb Pitch To Freq			Comb
+
+Map	device_encoder_1		Vol 1			Mix/Amp
+Map	device_encoder_2		Pan 1			Mix/Amp
+Map	device_encoder_3		Vol 2			Mix/Amp
+Map	device_encoder_4		Pan 2			Mix/Amp
+Map	device_encoder_5		Vol 3			Mix/Amp
+Map	device_encoder_6		Pan 3			Mix/Amp
+Map	device_encoder_7		Amp 1 Amt			Mix/Amp
+Map	device_encoder_8		Amp 2 Amt			Mix/Amp
+Map	fader_1		Amp 3 Amt			Mix/Amp
+Map	fader_2		Mix 1 Amt			Mix/Amp
+Map	fader_3		Mix 2 Amt			Mix/Amp
+Map	fader_4		Mix 3 Amt			Mix/Amp
+
+Map	device_encoder_1		Noise Type			Noise
+Map	device_encoder_2		Noise Color			Noise
+Map	device_encoder_3		Noise Color Amt			Noise
+Map	device_encoder_4		Noise Rate			Noise
+Map	device_encoder_5		Noise Rate Amt			Noise
+
+Map	device_encoder_1		Clock 1 Rate			Clock/Seq
+Map	device_encoder_2		Clock 1 Len			Clock/Seq
+Map	device_encoder_3		Clock 2 Rate			Clock/Seq
+Map	device_encoder_4		Clock 2 Len			Clock/Seq
+Map	device_encoder_5		Clock Rate Multiply			Clock/Seq
+Map	device_encoder_6		Seq Pos			Clock/Seq
+Map	device_encoder_7		Seq Len			Clock/Seq
+Map	device_encoder_8		Note Range			Clock/Seq
+Map	fader_1		Note Offset			Clock/Seq
+Map	fader_2		Quant Range			Clock/Seq
+Map	fader_3		Follow Host			Clock/Seq
+
+Map	device_encoder_1		Function Select			Function
+Map	device_encoder_2		Scale			Function
+Map	device_encoder_3		Lag Rate In			Function
+Map	device_encoder_4		Pan 1 Amt			Function
+Map	device_encoder_5		Pan 3 Amt			Function
+
+Map	device_encoder_1		Bend Range			Global/FX
+Map	device_encoder_2		Portamento			Global/FX
+Map	device_encoder_3		Reverb Type			Global/FX
+Map	device_encoder_4		Reverb Decay			Global/FX
+Map	device_encoder_5		Reverb Level			Global/FX
+Map	device_encoder_6		Scope Speed			Global/FX
+Map	fader_1		Auto			Global/FX
+Map	fader_2		Reverb On			Global/FX
+
+Map	fader_9		Master Level

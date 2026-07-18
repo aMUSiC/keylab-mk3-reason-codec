@@ -1,0 +1,29 @@
+Scope	Propellerhead Software	se.propellerheads.Osmium
+Define Group	Page	Main	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Osmium"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Drive 2			Main
+Map	device_encoder_2		Tone 2			Main
+Map	device_encoder_3		Overdrive Type 2			Main
+Map	device_encoder_4		Fold Type 2			Main
+Map	device_encoder_5		Bitcrush Rate 2			Main
+Map	device_encoder_6		Bitcrush Bits 2			Main
+Map	device_encoder_7		Mix 2			Main
+Map	device_encoder_8		Level 2			Main
+Map	fader_1		Morph X 2			Main
+Map	fader_2		Morph Y 2			Main
+Map	fader_3		Morph Width 2			Main
+Map	fader_4		Morph Type 2			Main
+Map	fader_5		Filter Reso 2			Main
+Map	fader_6		Filter Freq 2			Main
+Map	fader_7		Filter Slope 2			Main
+Map	fader_8		DryWet			Main
+
+Map	fader_9		Master Level

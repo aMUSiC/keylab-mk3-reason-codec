@@ -1098,23 +1098,6 @@ Map	device_encoder_8		EQ High Gain			Mix
 Map	fader_1		Ducker On			Mix
 Map	fader_2		EQ On			Mix
 
-Scope	Propellerheads	RV-7 Digital Reverb
-Define Group	Page	Main
-//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
-
-Map	target_mode		"device"
-Map	device_name		"RV-7"
-Map	device_icon		"CIRCLE_WAVEFORM"
-
-Map	select_device_page_1		Page=Main
-
-Map	device_encoder_1		Enabled			Main
-Map	device_encoder_2		Algorithm			Main
-Map	device_encoder_3		Size			Main
-Map	device_encoder_4		Decay			Main
-Map	device_encoder_5		Damping			Main
-Map	device_encoder_6		Dry/Wet			Main
-
 Scope	Propellerheads	RV7000 Advanced Reverb
 Define Group	Page	Main	Soft 1-4	Soft 5-8
 //	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
@@ -1147,6 +1130,23 @@ Map	device_encoder_1		Soft Knob 5			Soft 5-8
 Map	device_encoder_2		Soft Knob 6			Soft 5-8
 Map	device_encoder_3		Soft Knob 7			Soft 5-8
 Map	device_encoder_4		Soft Knob 8			Soft 5-8
+
+Scope	Propellerheads	RV-7 Digital Reverb
+Define Group	Page	Main
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"RV-7"
+Map	device_icon		"CIRCLE_WAVEFORM"
+
+Map	select_device_page_1		Page=Main
+
+Map	device_encoder_1		Enabled			Main
+Map	device_encoder_2		Algorithm			Main
+Map	device_encoder_3		Size			Main
+Map	device_encoder_4		Decay			Main
+Map	device_encoder_5		Damping			Main
+Map	device_encoder_6		Dry/Wet			Main
 
 Scope	Propellerheads	Scream 4 Distortion
 Define Group	Page	Damage	Cut	Body	Level
@@ -1427,6 +1427,89 @@ Map	device_encoder_2		Voice Count			Main
 Map	device_encoder_3		Detune			Main
 Map	device_encoder_4		Dry/Wet			Main
 
+Scope	Propellerhead Software	se.propellerheads.Algoritm
+Define Group	Page	Op1	Op2	Op3	Op4	Op5	Op6	Op7	Inactive
+Define Group	Page2	Op8	Op9	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Algoritm"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Op1
+Map	select_device_page_2		Page=Op2
+Map	select_device_page_3		Page=Op3
+Map	select_device_page_4		Page=Op4
+Map	select_device_page_5		Page=Op5
+Map	select_device_page_6		Page=Op6
+Map	select_device_page_7		Page=Op7
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Op8
+Map	select_device_page2_2		Page2=Op9
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Reverb Decay			Op1
+Map	device_encoder_2		Reverb Size			Op1
+Map	device_encoder_3		Reverb Damp			Op1
+Map	device_encoder_4		Reverb Early Reflections			Op1
+Map	device_encoder_5		Reverb Amount			Op1
+Map	device_encoder_6		Feedback			Op1
+Map	device_encoder_7		Level 1			Op1
+Map	device_encoder_8		Master			Op1
+Map	fader_1		Attack 1			Op1
+Map	fader_2		Decay 1			Op1
+Map	fader_3		Sustain 1			Op1
+Map	fader_4		Release 1			Op1
+
+Map	device_encoder_7		Level 2			Op2
+Map	fader_1		Attack 2			Op2
+Map	fader_2		Decay 2			Op2
+Map	fader_3		Sustain 2			Op2
+Map	fader_4		Release 2			Op2
+
+Map	device_encoder_7		Level 3			Op3
+Map	fader_1		Attack 3			Op3
+Map	fader_2		Decay 3			Op3
+Map	fader_3		Sustain 3			Op3
+Map	fader_4		Release 3			Op3
+
+Map	device_encoder_7		Level 4			Op4
+Map	fader_1		Attack 4			Op4
+Map	fader_2		Decay 4			Op4
+Map	fader_3		Sustain 4			Op4
+Map	fader_4		Release 4			Op4
+
+Map	device_encoder_7		Level 5			Op5
+Map	fader_1		Attack 5			Op5
+Map	fader_2		Decay 5			Op5
+Map	fader_3		Sustain 5			Op5
+Map	fader_4		Release 5			Op5
+
+Map	device_encoder_7		Level 6			Op6
+Map	fader_1		Attack 6			Op6
+Map	fader_2		Decay 6			Op6
+Map	fader_3		Sustain 6			Op6
+Map	fader_4		Release 6			Op6
+
+Map	device_encoder_7		Level 7			Op7
+Map	fader_1		Attack 7			Op7
+Map	fader_2		Decay 7			Op7
+Map	fader_3		Sustain 7			Op7
+Map	fader_4		Release 7			Op7
+
+Map	device_encoder_7		Level 8			Op8
+Map	fader_1		Attack 8			Op8
+Map	fader_2		Decay 8			Op8
+Map	fader_3		Sustain 8			Op8
+Map	fader_4		Release 8			Op8
+
+Map	device_encoder_7		Level 9			Op9
+Map	fader_1		Attack 9			Op9
+Map	fader_2		Decay 9			Op9
+Map	fader_3		Sustain 9			Op9
+Map	fader_4		Release 9			Op9
+
 Scope	Propellerheads	Combinator
 Define Group	Page	Macros 1-8	Macros 9-16	Macros 17-24	Macros 25-32
 //	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
@@ -1513,6 +1596,154 @@ Map	fader_7		Button 31			Macros 25-32
 Map	fader_8		Button 32			Macros 25-32
 
 Map	fader_9		Mixer Level
+
+Scope	Propellerhead Software	se.propellerheads.Complex
+Define Group	Page	ComplexOsc	AnalogOsc	Filter	LPG	Env/LFO	Shaper	Comb	Inactive
+Define Group	Page2	Mix/Amp	Noise	Clock/Seq	Function	Global/FX	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Complex-1"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=ComplexOsc
+Map	select_device_page_2		Page=AnalogOsc
+Map	select_device_page_3		Page=Filter
+Map	select_device_page_4		Page=LPG
+Map	select_device_page_5		Page=Env/LFO
+Map	select_device_page_6		Page=Shaper
+Map	select_device_page_7		Page=Comb
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Mix/Amp
+Map	select_device_page2_2		Page2=Noise
+Map	select_device_page2_3		Page2=Clock/Seq
+Map	select_device_page2_4		Page2=Function
+Map	select_device_page2_5		Page2=Global/FX
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		Osc 1 Wave			ComplexOsc
+Map	device_encoder_2		Osc 1 Pitch			ComplexOsc
+Map	device_encoder_3		Osc 1 Tune			ComplexOsc
+Map	device_encoder_4		Osc 1 Shape			ComplexOsc
+Map	device_encoder_5		Osc 2 Wave			ComplexOsc
+Map	device_encoder_6		Osc 2 Pitch			ComplexOsc
+Map	device_encoder_7		Osc 2 Tune			ComplexOsc
+Map	device_encoder_8		Osc 2 Shape			ComplexOsc
+Map	fader_1		Osc 1 Pitch Amt			ComplexOsc
+Map	fader_2		Osc 1 Shape Amt			ComplexOsc
+Map	fader_3		Osc 1 FM Amt			ComplexOsc
+Map	fader_4		Osc 1 AM Amt			ComplexOsc
+Map	fader_5		Osc 2 Pitch Amt			ComplexOsc
+Map	fader_6		Osc 2 Shape Amt			ComplexOsc
+Map	fader_7		Osc 2 FM Amt			ComplexOsc
+Map	fader_8		Osc 2 AM Amt			ComplexOsc
+
+Map	device_encoder_1		Osc 3 Range			AnalogOsc
+Map	device_encoder_2		Osc 3 Pitch			AnalogOsc
+Map	device_encoder_3		Osc 3 Shape			AnalogOsc
+Map	device_encoder_4		Osc 3 Pitch Amt1			AnalogOsc
+Map	device_encoder_5		Osc 3 Pitch Amt2			AnalogOsc
+Map	device_encoder_6		Osc 3 Shape Amt			AnalogOsc
+Map	device_encoder_7		Osc Mix			AnalogOsc
+Map	device_encoder_8		Osc Mix Amt			AnalogOsc
+Map	fader_1		Osc Sync			AnalogOsc
+Map	fader_2		Osc1 To Osc2 FM			AnalogOsc
+Map	fader_3		Osc1 To Osc2 AM			AnalogOsc
+
+Map	device_encoder_1		Filter Freq			Filter
+Map	device_encoder_2		Filter Reso			Filter
+Map	device_encoder_3		Filter Drive			Filter
+Map	device_encoder_4		Filter FM Amt			Filter
+Map	device_encoder_5		Filter Freq Amt1			Filter
+Map	device_encoder_6		Filter Freq Amt2			Filter
+Map	device_encoder_7		Filter Reso Amt			Filter
+
+Map	device_encoder_1		LPG1 Attack			LPG
+Map	device_encoder_2		LPG 1 Release			LPG
+Map	device_encoder_3		LPG 1 Filter			LPG
+Map	device_encoder_4		LPG 1 Attack Amt			LPG
+Map	device_encoder_5		LPG 1 Release Amt			LPG
+Map	device_encoder_6		LPG 2 Attack			LPG
+Map	device_encoder_7		LPG 2 Release			LPG
+Map	device_encoder_8		LPG 2 Filter			LPG
+Map	fader_1		LPG 2 Attack Amt			LPG
+Map	fader_2		LPG 2 Release Amt			LPG
+
+Map	device_encoder_1		Attack			Env/LFO
+Map	device_encoder_2		Decay			Env/LFO
+Map	device_encoder_3		Sustain			Env/LFO
+Map	device_encoder_4		Release			Env/LFO
+Map	device_encoder_5		LFO Wave			Env/LFO
+Map	device_encoder_6		LFO Rate			Env/LFO
+Map	device_encoder_7		LFO Rate Amt			Env/LFO
+Map	fader_1		Retrig			Env/LFO
+
+Map	device_encoder_1		Shaper Type			Shaper
+Map	device_encoder_2		Shaper Drive			Shaper
+Map	device_encoder_3		Shaper Sym			Shaper
+Map	device_encoder_4		Shaper Drive Amt			Shaper
+Map	device_encoder_5		Shaper Sym Amt			Shaper
+
+Map	device_encoder_1		Comb Gain			Comb
+Map	device_encoder_2		Comb Pitch			Comb
+Map	device_encoder_3		Comb Pitch Amt			Comb
+Map	device_encoder_4		Comb FB			Comb
+Map	device_encoder_5		Comb FB Amt			Comb
+Map	device_encoder_6		Comb Freq			Comb
+Map	device_encoder_7		Comb Freq Amt			Comb
+Map	device_encoder_8		Comb Peak			Comb
+Map	fader_1		Comb Peak Amt			Comb
+Map	fader_2		Comb DryWet			Comb
+Map	fader_3		Comb Pitch To Freq			Comb
+
+Map	device_encoder_1		Vol 1			Mix/Amp
+Map	device_encoder_2		Pan 1			Mix/Amp
+Map	device_encoder_3		Vol 2			Mix/Amp
+Map	device_encoder_4		Pan 2			Mix/Amp
+Map	device_encoder_5		Vol 3			Mix/Amp
+Map	device_encoder_6		Pan 3			Mix/Amp
+Map	device_encoder_7		Amp 1 Amt			Mix/Amp
+Map	device_encoder_8		Amp 2 Amt			Mix/Amp
+Map	fader_1		Amp 3 Amt			Mix/Amp
+Map	fader_2		Mix 1 Amt			Mix/Amp
+Map	fader_3		Mix 2 Amt			Mix/Amp
+Map	fader_4		Mix 3 Amt			Mix/Amp
+
+Map	device_encoder_1		Noise Type			Noise
+Map	device_encoder_2		Noise Color			Noise
+Map	device_encoder_3		Noise Color Amt			Noise
+Map	device_encoder_4		Noise Rate			Noise
+Map	device_encoder_5		Noise Rate Amt			Noise
+
+Map	device_encoder_1		Clock 1 Rate			Clock/Seq
+Map	device_encoder_2		Clock 1 Len			Clock/Seq
+Map	device_encoder_3		Clock 2 Rate			Clock/Seq
+Map	device_encoder_4		Clock 2 Len			Clock/Seq
+Map	device_encoder_5		Clock Rate Multiply			Clock/Seq
+Map	device_encoder_6		Seq Pos			Clock/Seq
+Map	device_encoder_7		Seq Len			Clock/Seq
+Map	device_encoder_8		Note Range			Clock/Seq
+Map	fader_1		Note Offset			Clock/Seq
+Map	fader_2		Quant Range			Clock/Seq
+Map	fader_3		Follow Host			Clock/Seq
+
+Map	device_encoder_1		Function Select			Function
+Map	device_encoder_2		Scale			Function
+Map	device_encoder_3		Lag Rate In			Function
+Map	device_encoder_4		Pan 1 Amt			Function
+Map	device_encoder_5		Pan 3 Amt			Function
+
+Map	device_encoder_1		Bend Range			Global/FX
+Map	device_encoder_2		Portamento			Global/FX
+Map	device_encoder_3		Reverb Type			Global/FX
+Map	device_encoder_4		Reverb Decay			Global/FX
+Map	device_encoder_5		Reverb Level			Global/FX
+Map	device_encoder_6		Scope Speed			Global/FX
+Map	fader_1		Auto			Global/FX
+Map	fader_2		Reverb On			Global/FX
+
+Map	fader_9		Master Level
 
 Scope	Propellerheads	Dr.REX Loop Player
 Define Group	Page	Loop	Filter	AmpEnv	Mod
@@ -1949,6 +2180,43 @@ Map	fader_1		Select Previous Patch			Global
 Map	fader_2		Select Next Patch			Global
 
 Map	fader_9		Master Volume
+
+Scope	Propellerhead Software	se.propellerheads.Friktion
+Define Group	Page	Bow	Pluck	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Friktion"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Bow
+Map	select_device_page_2		Page=Pluck
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_3		Bow Accent			Bow
+Map	device_encoder_4		Bow Pressure			Bow
+Map	device_encoder_5		Bow Position			Bow
+Map	device_encoder_6		Bow Noise			Bow
+Map	device_encoder_1		Vibrato Rate			Bow
+Map	device_encoder_2		Vibrato Amount			Bow
+Map	device_encoder_7		String Decay			Bow
+Map	device_encoder_8		Master Level			Bow
+Map	fader_1		Reverb Level			Bow
+Map	fader_2		Reverb Decay			Bow
+Map	fader_3		Reverb Early Reflections			Bow
+Map	fader_4		Stereo Image			Bow
+Map	fader_5		EQ Lo Gain			Bow
+Map	fader_6		EQ Hi Gain			Bow
+Map	fader_7		EQ Parametric Gain			Bow
+Map	fader_8		EQ Parametric Freq			Bow
+
+Map	device_encoder_1		Pluck Level			Pluck
+Map	device_encoder_2		Pluck Noise			Pluck
+Map	device_encoder_3		Harmonics Position			Pluck
+Map	device_encoder_4		Harmonics Touch			Pluck
+Map	device_encoder_5		Resonator Size			Pluck
+Map	device_encoder_6		Resonator Smear			Pluck
+Map	device_encoder_7		Resonator Direct			Pluck
 
 Scope	Propellerhead Software	se.propellerheads.Grain
 Define Group	Page	Sample	Grain	Spectral	Tape	Osc	Mixer	Filter	Inactive
@@ -2744,6 +3012,164 @@ Map	fader_4		Set all Mutes and Solos to Off			Global
 
 Map	fader_9		Master Level
 
+Scope	Propellerhead Software	se.propellerheads.layers
+Define Group	Page	LayerA	LayerB	LayerC	LayerD	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Layers"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=LayerA
+Map	select_device_page_2		Page=LayerB
+Map	select_device_page_3		Page=LayerC
+Map	select_device_page_4		Page=LayerD
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_8		Main_Volume			LayerA
+Map	device_encoder_1		LA_Filter_Cutoff			LayerA
+Map	device_encoder_2		LA_Filter_Env			LayerA
+Map	device_encoder_3		LA_Filter_LFO1			LayerA
+Map	device_encoder_4		LA_Filter_LFO2			LayerA
+Map	device_encoder_5		LA_Amp_LFO1			LayerA
+Map	device_encoder_6		LA_Amp_LFO2			LayerA
+Map	device_encoder_7		LA_Volume			LayerA
+Map	fader_1		LA_Amp_Attack			LayerA
+Map	fader_2		LA_Amp_Decay			LayerA
+Map	fader_3		LA_Amp_Sustain			LayerA
+Map	fader_4		LA_Amp_Release			LayerA
+Map	fader_5		LA_Filter_Attack			LayerA
+Map	fader_6		LA_Filter_Decay			LayerA
+Map	fader_7		LA_Filter_Sustain			LayerA
+Map	fader_8		LA_Filter_release			LayerA
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerB
+Map	device_encoder_2		LA_Filter_Env			LayerB
+Map	device_encoder_3		LA_Filter_LFO1			LayerB
+Map	device_encoder_4		LA_Filter_LFO2			LayerB
+Map	device_encoder_5		LA_Amp_LFO1			LayerB
+Map	device_encoder_6		LA_Amp_LFO2			LayerB
+Map	device_encoder_7		LA_Volume			LayerB
+Map	fader_1		LA_Amp_Attack			LayerB
+Map	fader_2		LA_Amp_Decay			LayerB
+Map	fader_3		LA_Amp_Sustain			LayerB
+Map	fader_4		LA_Amp_Release			LayerB
+Map	fader_5		LA_Filter_Attack			LayerB
+Map	fader_6		LA_Filter_Decay			LayerB
+Map	fader_7		LA_Filter_Sustain			LayerB
+Map	fader_8		LA_Filter_release			LayerB
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerC
+Map	device_encoder_2		LA_Filter_Env			LayerC
+Map	device_encoder_3		LA_Filter_LFO1			LayerC
+Map	device_encoder_4		LA_Filter_LFO2			LayerC
+Map	device_encoder_5		LA_Amp_LFO1			LayerC
+Map	device_encoder_6		LA_Amp_LFO2			LayerC
+Map	device_encoder_7		LA_Volume			LayerC
+Map	fader_1		LA_Amp_Attack			LayerC
+Map	fader_2		LA_Amp_Decay			LayerC
+Map	fader_3		LA_Amp_Sustain			LayerC
+Map	fader_4		LA_Amp_Release			LayerC
+Map	fader_5		LA_Filter_Attack			LayerC
+Map	fader_6		LA_Filter_Decay			LayerC
+Map	fader_7		LA_Filter_Sustain			LayerC
+Map	fader_8		LA_Filter_release			LayerC
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerD
+Map	device_encoder_2		LA_Filter_Env			LayerD
+Map	device_encoder_3		LA_Filter_LFO1			LayerD
+Map	device_encoder_4		LA_Filter_LFO2			LayerD
+Map	device_encoder_5		LA_Amp_LFO1			LayerD
+Map	device_encoder_6		LA_Amp_LFO2			LayerD
+Map	device_encoder_7		LA_Volume			LayerD
+Map	fader_1		LA_Amp_Attack			LayerD
+Map	fader_2		LA_Amp_Decay			LayerD
+Map	fader_3		LA_Amp_Sustain			LayerD
+Map	fader_4		LA_Amp_Release			LayerD
+Map	fader_5		LA_Filter_Attack			LayerD
+Map	fader_6		LA_Filter_Decay			LayerD
+Map	fader_7		LA_Filter_Sustain			LayerD
+Map	fader_8		LA_Filter_release			LayerD
+
+Scope	Propellerhead Software	se.propellerheads.layers_wave_edition
+Define Group	Page	LayerA	LayerB	LayerC	LayerD	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Layers Wave"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=LayerA
+Map	select_device_page_2		Page=LayerB
+Map	select_device_page_3		Page=LayerC
+Map	select_device_page_4		Page=LayerD
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_8		Main_Volume			LayerA
+Map	device_encoder_1		LA_Filter_Cutoff			LayerA
+Map	device_encoder_2		LA_Filter_Env			LayerA
+Map	device_encoder_3		LA_Filter_LFO1			LayerA
+Map	device_encoder_4		LA_Filter_LFO2			LayerA
+Map	device_encoder_5		LA_Amp_LFO1			LayerA
+Map	device_encoder_6		LA_Amp_LFO2			LayerA
+Map	device_encoder_7		LA_Volume			LayerA
+Map	fader_1		LA_Amp_Attack			LayerA
+Map	fader_2		LA_Amp_Decay			LayerA
+Map	fader_3		LA_Amp_Sustain			LayerA
+Map	fader_4		LA_Amp_Release			LayerA
+Map	fader_5		LA_Filter_Attack			LayerA
+Map	fader_6		LA_Filter_Decay			LayerA
+Map	fader_7		LA_Filter_Sustain			LayerA
+Map	fader_8		LA_Filter_release			LayerA
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerB
+Map	device_encoder_2		LA_Filter_Env			LayerB
+Map	device_encoder_3		LA_Filter_LFO1			LayerB
+Map	device_encoder_4		LA_Filter_LFO2			LayerB
+Map	device_encoder_5		LA_Amp_LFO1			LayerB
+Map	device_encoder_6		LA_Amp_LFO2			LayerB
+Map	device_encoder_7		LA_Volume			LayerB
+Map	fader_1		LA_Amp_Attack			LayerB
+Map	fader_2		LA_Amp_Decay			LayerB
+Map	fader_3		LA_Amp_Sustain			LayerB
+Map	fader_4		LA_Amp_Release			LayerB
+Map	fader_5		LA_Filter_Attack			LayerB
+Map	fader_6		LA_Filter_Decay			LayerB
+Map	fader_7		LA_Filter_Sustain			LayerB
+Map	fader_8		LA_Filter_release			LayerB
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerC
+Map	device_encoder_2		LA_Filter_Env			LayerC
+Map	device_encoder_3		LA_Filter_LFO1			LayerC
+Map	device_encoder_4		LA_Filter_LFO2			LayerC
+Map	device_encoder_5		LA_Amp_LFO1			LayerC
+Map	device_encoder_6		LA_Amp_LFO2			LayerC
+Map	device_encoder_7		LA_Volume			LayerC
+Map	fader_1		LA_Amp_Attack			LayerC
+Map	fader_2		LA_Amp_Decay			LayerC
+Map	fader_3		LA_Amp_Sustain			LayerC
+Map	fader_4		LA_Amp_Release			LayerC
+Map	fader_5		LA_Filter_Attack			LayerC
+Map	fader_6		LA_Filter_Decay			LayerC
+Map	fader_7		LA_Filter_Sustain			LayerC
+Map	fader_8		LA_Filter_release			LayerC
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerD
+Map	device_encoder_2		LA_Filter_Env			LayerD
+Map	device_encoder_3		LA_Filter_LFO1			LayerD
+Map	device_encoder_4		LA_Filter_LFO2			LayerD
+Map	device_encoder_5		LA_Amp_LFO1			LayerD
+Map	device_encoder_6		LA_Amp_LFO2			LayerD
+Map	device_encoder_7		LA_Volume			LayerD
+Map	fader_1		LA_Amp_Attack			LayerD
+Map	fader_2		LA_Amp_Decay			LayerD
+Map	fader_3		LA_Amp_Sustain			LayerD
+Map	fader_4		LA_Amp_Release			LayerD
+Map	fader_5		LA_Filter_Attack			LayerD
+Map	fader_6		LA_Filter_Decay			LayerD
+Map	fader_7		LA_Filter_Sustain			LayerD
+Map	fader_8		LA_Filter_release			LayerD
+
 Scope	Propellerheads	Malstrom Graintable Synthesizer
 Define Group	Page	Osc A	Osc B	Filter	Mods	Wheel	Global
 //	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
@@ -3050,33 +3476,6 @@ Map	fader_1		ReTrig			Global
 
 Map	fader_9		Volume
 
-Scope	Propellerheads	NN-XT Advanced Sampler
-Define Group	Page	Filter	Amp/Mod
-//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
-
-Map	target_mode		"device"
-Map	device_name		"NN-XT"
-Map	device_icon		"CIRCLE_KEYS"
-
-Map	select_device_page_1		Page=Filter
-Map	select_device_page_2		Page=Amp/Mod
-
-Map	device_encoder_1		Filter Freq			Filter
-Map	device_encoder_2		Filter Res			Filter
-Map	device_encoder_3		External Controller			Filter
-Map	device_encoder_4		External Controller Source			Filter
-
-Map	fader_1		High Quality Interpolation			Filter
-Map	fader_2		Sample			Filter
-
-Map	device_encoder_1		Amp Env Attack			Amp/Mod
-Map	device_encoder_2		Amp Env Decay			Amp/Mod
-Map	device_encoder_3		Amp Env Release			Amp/Mod
-Map	device_encoder_4		Mod Env Decay			Amp/Mod
-Map	fader_1		Mod Wheel			Amp/Mod
-
-Map	fader_9		Master Volume
-
 Scope	Propellerheads	NN19 Digital Sampler
 Define Group	Page	Osc	Filter	AmpEnv	Mod	Wheel
 //	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
@@ -3153,6 +3552,93 @@ Map	fader_1		Mod Wheel			Wheel
 
 Map	fader_9		Master Level
 
+Scope	Propellerheads	NN-XT Advanced Sampler
+Define Group	Page	Filter	Amp/Mod
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"NN-XT"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Filter
+Map	select_device_page_2		Page=Amp/Mod
+
+Map	device_encoder_1		Filter Freq			Filter
+Map	device_encoder_2		Filter Res			Filter
+Map	device_encoder_3		External Controller			Filter
+Map	device_encoder_4		External Controller Source			Filter
+
+Map	fader_1		High Quality Interpolation			Filter
+Map	fader_2		Sample			Filter
+
+Map	device_encoder_1		Amp Env Attack			Amp/Mod
+Map	device_encoder_2		Amp Env Decay			Amp/Mod
+Map	device_encoder_3		Amp Env Release			Amp/Mod
+Map	device_encoder_4		Mod Env Decay			Amp/Mod
+Map	fader_1		Mod Wheel			Amp/Mod
+
+Map	fader_9		Master Volume
+
+Scope	Propellerhead Software	se.propellerheads.Objekt
+Define Group	Page	Main	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Objekt"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Impact Level			Main
+Map	device_encoder_2		Impact Freq			Main
+Map	device_encoder_3		Impact Hardness			Main
+Map	device_encoder_4		Noise Level			Main
+Map	device_encoder_5		Noise Rate			Main
+Map	device_encoder_6		Noise Type			Main
+Map	device_encoder_7		Modal Decay			Main
+Map	device_encoder_8		Modal Mix Level			Main
+Map	fader_1		Obj 1 Decay			Main
+Map	fader_2		Obj 1 Damping Hi Freq			Main
+Map	fader_3		Obj 1 Damping Hi Slope			Main
+Map	fader_4		Obj 1 Mix Level			Main
+Map	fader_5		Obj 2 Decay			Main
+Map	fader_6		Obj 2 Damping Hi Freq			Main
+Map	fader_7		Obj 2 Damping Hi Slope			Main
+Map	fader_8		Obj 2 Mix Level			Main
+
+Map	fader_9		Master Volume
+
+Scope	Propellerhead Software	se.propellerheads.Osmium
+Define Group	Page	Main	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Osmium"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Drive 2			Main
+Map	device_encoder_2		Tone 2			Main
+Map	device_encoder_3		Overdrive Type 2			Main
+Map	device_encoder_4		Fold Type 2			Main
+Map	device_encoder_5		Bitcrush Rate 2			Main
+Map	device_encoder_6		Bitcrush Bits 2			Main
+Map	device_encoder_7		Mix 2			Main
+Map	device_encoder_8		Level 2			Main
+Map	fader_1		Morph X 2			Main
+Map	fader_2		Morph Y 2			Main
+Map	fader_3		Morph Width 2			Main
+Map	fader_4		Morph Type 2			Main
+Map	fader_5		Filter Reso 2			Main
+Map	fader_6		Filter Freq 2			Main
+Map	fader_7		Filter Slope 2			Main
+Map	fader_8		DryWet			Main
+
+Map	fader_9		Master Level
+
 Scope	Propellerhead Software	se.propellerheads.Pangea
 Define Group	Page	Sample	Filter	Amp	FX	Wheel
 //	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
@@ -3214,6 +3700,51 @@ Map	device_encoder_2		ModWheel_to_Filter_Cutoff			Wheel
 Map	device_encoder_3		ModWheel_to_Amp_Level			Wheel
 
 Map	fader_9		Master_Volume
+
+Scope	Propellerhead Software	se.propellerheads.Parsec
+Define Group	Page	EngineA	EngineB	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Parsec 2"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=EngineA
+Map	select_device_page_2		Page=EngineB
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		A Mod1 X			EngineA
+Map	device_encoder_2		A Mod1 Y			EngineA
+Map	device_encoder_3		A Mod2 X			EngineA
+Map	device_encoder_4		A Mod2 Y			EngineA
+Map	device_encoder_5		A Cutoff Slope			EngineA
+Map	device_encoder_6		A Cutoff Freq			EngineA
+Map	device_encoder_7		A Gen X			EngineA
+Map	device_encoder_8		Balance			EngineA
+Map	fader_1		Env1 Attack			EngineA
+Map	fader_2		Env1 Decay			EngineA
+Map	fader_3		Env1 Sustain			EngineA
+Map	fader_4		Env1 Release			EngineA
+Map	fader_5		Amp Attack			EngineA
+Map	fader_6		Amp Decay			EngineA
+Map	fader_7		Amp Sustain			EngineA
+Map	fader_8		Amp Release			EngineA
+
+Map	device_encoder_1		B Mod1 X			EngineB
+Map	device_encoder_2		B Mod1 Y			EngineB
+Map	device_encoder_3		B Mod2 X			EngineB
+Map	device_encoder_4		B Mod2 Y			EngineB
+Map	device_encoder_5		B Cutoff Slope			EngineB
+Map	device_encoder_6		B Cutoff Freq			EngineB
+Map	device_encoder_7		B Gen X			EngineB
+Map	fader_1		Env2 Attack			EngineB
+Map	fader_2		Env2 Decay			EngineB
+Map	fader_3		Env2 Sustain			EngineB
+Map	fader_4		Env2 Release			EngineB
+Map	fader_5		Env2 Delay			EngineB
+Map	fader_6		Env2 Hold			EngineB
+Map	fader_7		LFO1 Rate			EngineB
+Map	fader_8		Spread			EngineB
 
 Scope	Propellerhead Software	se.propellerheads.Polytone
 Define Group	Page	Osc A	Filter A	Env A	Osc B	Filter B	Env B	Global	Inactive
@@ -3349,6 +3880,108 @@ Map	device_encoder_6		Wheel to LFO B			Wheel
 Map	device_encoder_7		Pitch Bend Range A			Wheel
 Map	device_encoder_8		Pitch Bend Range B			Wheel
 
+Scope	Propellerhead Software	se.propellerheads.ProcessedPianos
+Define Group	Page	Acoustic	Bass	Cinematic	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Processed Pianos"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Acoustic
+Map	select_device_page_2		Page=Bass
+Map	select_device_page_3		Page=Cinematic
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Mic_A_DryLevel			Acoustic
+Map	device_encoder_2		Mic_A_FXLevel			Acoustic
+Map	device_encoder_3		Mic_A_Attack			Acoustic
+Map	device_encoder_4		Mic_A_LowCut			Acoustic
+Map	device_encoder_5		Mic_A_HiCut			Acoustic
+Map	device_encoder_6		Mic_A_StereoWidth			Acoustic
+Map	device_encoder_7		Mic_A_EchoAmount			Acoustic
+Map	device_encoder_8		Mic_A_ReverbAmount			Acoustic
+Map	fader_1		LoFi_SampleRate			Acoustic
+Map	fader_2		LoFi_BitDepth			Acoustic
+Map	fader_3		Filter_Frequency			Acoustic
+Map	fader_4		Filter_Resonance			Acoustic
+Map	fader_5		Treble			Acoustic
+Map	fader_6		Bass			Acoustic
+Map	fader_7		InsertEchoAmount			Acoustic
+Map	fader_8		InsertReverbAmount			Acoustic
+
+Map	device_encoder_1		Mic_B_DryLevel			Bass
+Map	device_encoder_2		Mic_B_FXLevel			Bass
+Map	device_encoder_3		Mic_B_Attack			Bass
+Map	device_encoder_4		Mic_B_LowCut			Bass
+Map	device_encoder_5		Mic_B_HiCut			Bass
+Map	device_encoder_6		Mic_B_StereoWidth			Bass
+Map	device_encoder_7		Mic_B_EchoAmount			Bass
+Map	device_encoder_8		Mic_B_ReverbAmount			Bass
+Map	fader_1		Echo_Synced_Time			Bass
+Map	fader_2		Echo_Feedback_Amount			Bass
+Map	fader_3		Echo_Feedback_Saturation			Bass
+Map	fader_4		Echo_Level			Bass
+Map	fader_5		Reverb_Time			Bass
+Map	fader_6		Reverb_LoDamp			Bass
+Map	fader_7		Reverb_Shimmer			Bass
+Map	fader_8		Reverb_Level			Bass
+
+Map	device_encoder_1		Mic_C_DryLevel			Cinematic
+Map	device_encoder_2		Mic_C_FXLevel			Cinematic
+Map	device_encoder_3		Mic_C_Attack			Cinematic
+Map	device_encoder_4		Mic_C_LowCut			Cinematic
+Map	device_encoder_5		Mic_C_HiCut			Cinematic
+Map	device_encoder_6		Mic_C_StereoWidth			Cinematic
+Map	device_encoder_7		Mic_C_EchoAmount			Cinematic
+Map	device_encoder_8		Mic_C_ReverbAmount			Cinematic
+Map	fader_1		EQ_LowGain			Cinematic
+Map	fader_2		EQ_LoMidGain			Cinematic
+Map	fader_3		EQ_HiMidGain			Cinematic
+Map	fader_4		EQ_HiGain			Cinematic
+Map	fader_5		EQ_LowFreq			Cinematic
+Map	fader_6		EQ_LoMidFreq			Cinematic
+Map	fader_7		EQ_HiMidFreq			Cinematic
+Map	fader_8		EQ_HiFreq			Cinematic
+
+Scope	Propellerhead Software	se.propellerheads.RadicalKeys
+Define Group	Page	Main	FX	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Radical Keys"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=FX
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Character			Main
+Map	device_encoder_2		Instrument Blend			Main
+Map	device_encoder_3		Master Volume			Main
+Map	device_encoder_4		Vel Resp Low			Main
+Map	device_encoder_5		Vel Resp Curve			Main
+Map	device_encoder_6		Vel Resp High			Main
+Map	device_encoder_7		Tune			Main
+Map	device_encoder_8		Tune Drift			Main
+Map	fader_1		Overdrive Drive			Main
+Map	fader_2		Overdrive Presence			Main
+Map	fader_3		EQ Lo Gain			Main
+Map	fader_4		EQ Mid Gain			Main
+Map	fader_5		EQ Hi Gain			Main
+Map	fader_6		Chorus Intensity			Main
+Map	fader_7		Ambience Level			Main
+Map	fader_8		Ambience Type			Main
+
+Map	device_encoder_1		Symp Res Level			FX
+Map	device_encoder_2		Symp Res Release			FX
+Map	device_encoder_3		Env Attack			FX
+Map	device_encoder_4		Env Decay Curve			FX
+Map	device_encoder_5		Env Release			FX
+Map	device_encoder_6		Key Down Level			FX
+Map	device_encoder_7		Key Up Level			FX
+Map	device_encoder_8		Pedal Level			FX
+
 Scope	Propellerhead Software	se.propellerheads.radicalpiano
 Define Group	Page	Tone	Space	Keys	Global
 //	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
@@ -3393,6 +4026,137 @@ Map	device_encoder_4		Tune			Global
 Map	device_encoder_5		Tune Drift			Global
 
 Map	fader_9		Master Volume
+
+Scope	Propellerhead Software	se.propellerheads.RDK
+Define Group	Page	Kick	Snare	Toms	HiHat	Ride	Crash1	Crash2	Inactive
+Define Group	Page2	Tamb	Cross	Other	All	Inactive2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Reason Drum Kits"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Kick
+Map	select_device_page_2		Page=Snare
+Map	select_device_page_3		Page=Toms
+Map	select_device_page_4		Page=HiHat
+Map	select_device_page_5		Page=Ride
+Map	select_device_page_6		Page=Crash1
+Map	select_device_page_7		Page=Crash2
+Map	select_device_page_inactive		Page=Inactive
+
+Map	select_device_page2_1		Page2=Tamb
+Map	select_device_page2_2		Page2=Cross
+Map	select_device_page2_3		Page2=Other
+Map	select_device_page2_4		Page2=All
+Map	select_device_page2_inactive		Page2=Inactive2
+
+Map	device_encoder_1		bd_pitch			Kick
+Map	device_encoder_2		bd_eq_ls_freq			Kick
+Map	device_encoder_3		bd_eq_ls_gain			Kick
+Map	device_encoder_4		bd_eq_peak_freq			Kick
+Map	device_encoder_5		bd_eq_peak_q			Kick
+Map	device_encoder_6		bd_eq_peak_gain			Kick
+Map	device_encoder_7		bd_eq_hs_freq			Kick
+Map	device_encoder_8		bd_eq_hs_gain			Kick
+Map	fader_1		bd_mix_vol			Kick
+Map	fader_2		sd_mix_vol			Kick
+Map	fader_3		tm_mix_vol			Kick
+Map	fader_4		hh_mix_vol			Kick
+Map	fader_5		oh_mix_vol			Kick
+Map	fader_6		am_mix_vol			Kick
+Map	fader_7		mst_rvb_ret			Kick
+Map	fader_8		mst_mix_vol			Kick
+
+Map	device_encoder_1		sd_pitch			Snare
+Map	device_encoder_2		sd_eq_ls_freq			Snare
+Map	device_encoder_3		sd_eq_ls_gain			Snare
+Map	device_encoder_4		sd_eq_peak_freq			Snare
+Map	device_encoder_5		sd_eq_peak_q			Snare
+Map	device_encoder_6		sd_eq_peak_gain			Snare
+Map	device_encoder_7		sd_eq_hs_freq			Snare
+Map	device_encoder_8		sd_eq_hs_gain			Snare
+
+Map	device_encoder_1		tm_pitch			Toms
+Map	device_encoder_2		tm_eq_ls_freq			Toms
+Map	device_encoder_3		tm_eq_ls_gain			Toms
+Map	device_encoder_4		tm_eq_peak_freq			Toms
+Map	device_encoder_5		tm_eq_peak_q			Toms
+Map	device_encoder_6		tm_eq_peak_gain			Toms
+Map	device_encoder_7		tm_eq_hs_freq			Toms
+Map	device_encoder_8		tm_eq_hs_gain			Toms
+
+Map	device_encoder_1		hh_pitch			HiHat
+Map	device_encoder_2		hh_eq_ls_freq			HiHat
+Map	device_encoder_3		hh_eq_ls_gain			HiHat
+Map	device_encoder_4		hh_eq_peak_freq			HiHat
+Map	device_encoder_5		hh_eq_peak_q			HiHat
+Map	device_encoder_6		hh_eq_peak_gain			HiHat
+Map	device_encoder_7		hh_eq_hs_freq			HiHat
+Map	device_encoder_8		hh_eq_hs_gain			HiHat
+
+Map	device_encoder_1		rd_pitch			Ride
+Map	device_encoder_2		rd_eq_ls_freq			Ride
+Map	device_encoder_3		rd_eq_ls_gain			Ride
+Map	device_encoder_4		rd_eq_peak_freq			Ride
+Map	device_encoder_5		rd_eq_peak_q			Ride
+Map	device_encoder_6		rd_eq_peak_gain			Ride
+Map	device_encoder_7		rd_eq_hs_freq			Ride
+Map	device_encoder_8		rd_eq_hs_gain			Ride
+
+Map	device_encoder_1		cr1_pitch			Crash1
+Map	device_encoder_2		cr1_eq_ls_freq			Crash1
+Map	device_encoder_3		cr1_eq_ls_gain			Crash1
+Map	device_encoder_4		cr1_eq_peak_freq			Crash1
+Map	device_encoder_5		cr1_eq_peak_q			Crash1
+Map	device_encoder_6		cr1_eq_peak_gain			Crash1
+Map	device_encoder_7		cr1_eq_hs_freq			Crash1
+Map	device_encoder_8		cr1_eq_hs_gain			Crash1
+
+Map	device_encoder_1		cr2_pitch			Crash2
+Map	device_encoder_2		cr2_eq_ls_freq			Crash2
+Map	device_encoder_3		cr2_eq_ls_gain			Crash2
+Map	device_encoder_4		cr2_eq_peak_freq			Crash2
+Map	device_encoder_5		cr2_eq_peak_q			Crash2
+Map	device_encoder_6		cr2_eq_peak_gain			Crash2
+Map	device_encoder_7		cr2_eq_hs_freq			Crash2
+Map	device_encoder_8		cr2_eq_hs_gain			Crash2
+
+Map	device_encoder_1		tb_level			Tamb
+Map	device_encoder_2		tb_eq_ls_freq			Tamb
+Map	device_encoder_3		tb_eq_ls_gain			Tamb
+Map	device_encoder_4		tb_eq_peak_freq			Tamb
+Map	device_encoder_5		tb_eq_peak_q			Tamb
+Map	device_encoder_6		tb_eq_peak_gain			Tamb
+Map	device_encoder_7		tb_eq_hs_freq			Tamb
+Map	device_encoder_8		tb_eq_hs_gain			Tamb
+
+Map	device_encoder_1		clfs_level			Cross
+Map	device_encoder_2		clfs_eq_ls_freq			Cross
+Map	device_encoder_3		clfs_eq_ls_gain			Cross
+Map	device_encoder_4		clfs_eq_peak_freq			Cross
+Map	device_encoder_5		clfs_eq_peak_q			Cross
+Map	device_encoder_6		clfs_eq_peak_gain			Cross
+Map	device_encoder_7		clfs_eq_hs_freq			Cross
+Map	device_encoder_8		clfs_eq_hs_gain			Cross
+
+Map	device_encoder_1		oh_mix_width			Other
+Map	device_encoder_2		oh_eq_ls_freq			Other
+Map	device_encoder_3		oh_eq_ls_gain			Other
+Map	device_encoder_4		oh_eq_peak_freq			Other
+Map	device_encoder_5		oh_eq_peak_q			Other
+Map	device_encoder_6		oh_eq_peak_gain			Other
+Map	device_encoder_7		oh_eq_hs_freq			Other
+Map	device_encoder_8		oh_eq_hs_gain			Other
+
+Map	device_encoder_1		am_mix_width			All
+Map	device_encoder_2		am_eq_ls_freq			All
+Map	device_encoder_3		am_eq_ls_gain			All
+Map	device_encoder_4		am_eq_peak_freq			All
+Map	device_encoder_5		am_eq_peak_q			All
+Map	device_encoder_6		am_eq_peak_gain			All
+Map	device_encoder_7		am_eq_hs_freq			All
+Map	device_encoder_8		am_eq_hs_gain			All
 
 Scope	Propellerheads	Redrum Drum Computer
 Define Group	Page	Level	Pan	Send 1	Send 2	Pitch	Length	VelLvl	Inactive
@@ -3660,6 +4424,104 @@ Map	fader_5		Delay_Feedback			Master
 
 Map	fader_9		Master_Volume
 
+Scope	Propellerhead Software	se.propellerheads.ScenicHybrid
+Define Group	Page	EngineA	EngineB	FilterA	FilterB	ReverbA	ReverbB	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Scenic Hybrid"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=EngineA
+Map	select_device_page_2		Page=EngineB
+Map	select_device_page_3		Page=FilterA
+Map	select_device_page_4		Page=FilterB
+Map	select_device_page_5		Page=ReverbA
+Map	select_device_page_6		Page=ReverbB
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_5		Macro1			EngineA
+Map	device_encoder_6		Macro2			EngineA
+Map	device_encoder_7		Macro3			EngineA
+Map	device_encoder_8		MasterFX_Volume			EngineA
+Map	device_encoder_1		EA_Start_Pos			EngineA
+Map	device_encoder_2		EA_Granular_Rate			EngineA
+Map	device_encoder_3		EA_Granular_Size			EngineA
+Map	device_encoder_4		EA_Frequency			EngineA
+Map	fader_1		EA_AmpEnv_Attack			EngineA
+Map	fader_2		EA_AmpEnv_Decay			EngineA
+Map	fader_3		EA_AmpEnv_Sustain			EngineA
+Map	fader_4		EA_AmpEnv_Release			EngineA
+Map	fader_5		EA_FilterEnv_Attack			EngineA
+Map	fader_6		EA_FilterEnv_Decay			EngineA
+Map	fader_7		EA_FilterEnv_Sustain			EngineA
+Map	fader_8		EA_FilterEnv_Release			EngineA
+
+Map	device_encoder_1		EB_Start_Pos			EngineB
+Map	device_encoder_2		EB_Granular_Rate			EngineB
+Map	device_encoder_3		EB_Granular_Size			EngineB
+Map	device_encoder_4		EB_Frequency			EngineB
+Map	fader_1		EB_AmpEnv_Attack			EngineB
+Map	fader_2		EB_AmpEnv_Decay			EngineB
+Map	fader_3		EB_AmpEnv_Sustain			EngineB
+Map	fader_4		EB_AmpEnv_Release			EngineB
+Map	fader_5		EB_FilterEnv_Attack			EngineB
+Map	fader_6		EB_FilterEnv_Decay			EngineB
+Map	fader_7		EB_FilterEnv_Sustain			EngineB
+Map	fader_8		EB_FilterEnv_Release			EngineB
+
+Map	device_encoder_1		EA_InsertFX_Chorus_Rate			FilterA
+Map	device_encoder_2		EA_InsertFX_Chorus_Depth			FilterA
+Map	device_encoder_3		EA_InsertFX_Chorus_Man			FilterA
+Map	device_encoder_4		EA_InsertFX_Chorus_Mix			FilterA
+Map	fader_1		EA_InsertFX_Phaser_Rate			FilterA
+Map	fader_2		EA_InsertFX_Phaser_Feedback			FilterA
+Map	fader_3		EA_InsertFX_Phaser_Mix			FilterA
+Map	fader_4		EA_InsertFX_Sat_Drive			FilterA
+Map	fader_5		EA_InsertFX_Sat_Density			FilterA
+Map	fader_6		EA_InsertFX_TS_Low			FilterA
+Map	fader_7		EA_InsertFX_TS_Mid			FilterA
+Map	fader_8		EA_InsertFX_TS_High			FilterA
+
+Map	device_encoder_1		EB_InsertFX_Chorus_Rate			FilterB
+Map	device_encoder_2		EB_InsertFX_Chorus_Depth			FilterB
+Map	device_encoder_3		EB_InsertFX_Chorus_Man			FilterB
+Map	device_encoder_4		EB_InsertFX_Chorus_Mix			FilterB
+Map	fader_1		EB_InsertFX_Phaser_Rate			FilterB
+Map	fader_2		EB_InsertFX_Phaser_Feedback			FilterB
+Map	fader_3		EB_InsertFX_Phaser_Mix			FilterB
+Map	fader_4		EB_InsertFX_Sat_Drive			FilterB
+Map	fader_5		EB_InsertFX_Sat_Density			FilterB
+Map	fader_6		EB_InsertFX_TS_Low			FilterB
+Map	fader_7		EB_InsertFX_TS_Mid			FilterB
+Map	fader_8		EB_InsertFX_TS_High			FilterB
+
+Map	device_encoder_1		EA_Echo_Synced_Time			ReverbA
+Map	device_encoder_2		EA_Echo_Flutter			ReverbA
+Map	device_encoder_3		EA_Reverb_Time			ReverbA
+Map	device_encoder_4		EA_Reverb_Pre_Delay			ReverbA
+Map	fader_1		EA_Echo_Low_Damping			ReverbA
+Map	fader_2		EA_Echo_High_Damping			ReverbA
+Map	fader_3		EA_Echo_Feedback			ReverbA
+Map	fader_4		EA_Echo_Saturation			ReverbA
+Map	fader_5		EA_Reverb_Low_Damping			ReverbA
+Map	fader_6		EA_Reverb_Damping			ReverbA
+Map	fader_7		EA_Echo_Level			ReverbA
+Map	fader_8		EA_Reverb_Level			ReverbA
+
+Map	device_encoder_1		EB_Echo_Synced_Time			ReverbB
+Map	device_encoder_2		EB_Echo_Flutter			ReverbB
+Map	device_encoder_3		EB_Reverb_Time			ReverbB
+Map	device_encoder_4		EB_Reverb_Pre_Delay			ReverbB
+Map	fader_1		EB_Echo_Low_Damping			ReverbB
+Map	fader_2		EB_Echo_High_Damping			ReverbB
+Map	fader_3		EB_Echo_Feedback			ReverbB
+Map	fader_4		EB_Echo_Saturation			ReverbB
+Map	fader_5		EB_Reverb_Low_Damping			ReverbB
+Map	fader_6		EB_Reverb_Damping			ReverbB
+Map	fader_7		EB_Echo_Level			ReverbB
+Map	fader_8		EB_Reverb_Level			ReverbB
+
 Scope	Propellerheads	SubTractor Analog Synthesizer
 Define Group	Page	Osc 1	Osc 2	Filter	AmpEnv	ModEnv	LFOs	ModWhl	Inactive
 Define Group	Page2	Vel/Ext	Inactive2
@@ -3925,6 +4787,134 @@ Map	fader_7		Step Sequencer Run			FX/Seq
 Map	fader_8		Step Sequencer Step Count			FX/Seq
 
 Map	fader_9		Master Level
+
+Scope	Propellerhead Software	se.propellerheads.Umpf
+Define Group	Page	Filter	Vol/Pan	Hold/Rel	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Umpf Club Drums"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Filter
+Map	select_device_page_2		Page=Vol/Pan
+Map	select_device_page_3		Page=Hold/Rel
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Drum_1_Hi_Cut_Freq			Filter
+Map	device_encoder_2		Drum_2_Hi_Cut_Freq			Filter
+Map	device_encoder_3		Drum_3_Hi_Cut_Freq			Filter
+Map	device_encoder_4		Drum_4_Hi_Cut_Freq			Filter
+Map	device_encoder_5		Drum_5_Hi_Cut_Freq			Filter
+Map	device_encoder_6		Drum_6_Hi_Cut_Freq			Filter
+Map	device_encoder_7		Drum_7_Hi_Cut_Freq			Filter
+Map	device_encoder_8		Drum_8_Hi_Cut_Freq			Filter
+Map	fader_1		Drum_1_Lo_Cut_Freq			Filter
+Map	fader_2		Drum_2_Lo_Cut_Freq			Filter
+Map	fader_3		Drum_3_Lo_Cut_Freq			Filter
+Map	fader_4		Drum_4_Lo_Cut_Freq			Filter
+Map	fader_5		Drum_5_Lo_Cut_Freq			Filter
+Map	fader_6		Drum_6_Lo_Cut_Freq			Filter
+Map	fader_7		Drum_7_Lo_Cut_Freq			Filter
+Map	fader_8		Drum_8_Lo_Cut_Freq			Filter
+
+Map	device_encoder_1		Drum_1_Pan			Vol/Pan
+Map	device_encoder_2		Drum_2_Pan			Vol/Pan
+Map	device_encoder_3		Drum_3_Pan			Vol/Pan
+Map	device_encoder_4		Drum_4_Pan			Vol/Pan
+Map	device_encoder_5		Drum_5_Pan			Vol/Pan
+Map	device_encoder_6		Drum_6_Pan			Vol/Pan
+Map	device_encoder_7		Drum_7_Pan			Vol/Pan
+Map	device_encoder_8		Drum_8_Pan			Vol/Pan
+Map	fader_1		Drum_1_Volume			Vol/Pan
+Map	fader_2		Drum_2_Volume			Vol/Pan
+Map	fader_3		Drum_3_Volume			Vol/Pan
+Map	fader_4		Drum_4_Volume			Vol/Pan
+Map	fader_5		Drum_5_Volume			Vol/Pan
+Map	fader_6		Drum_6_Volume			Vol/Pan
+Map	fader_7		Drum_7_Volume			Vol/Pan
+Map	fader_8		Drum_8_Volume			Vol/Pan
+
+Map	device_encoder_1		Drum_1_Release			Hold/Rel
+Map	device_encoder_2		Drum_2_Release			Hold/Rel
+Map	device_encoder_3		Drum_3_Release			Hold/Rel
+Map	device_encoder_4		Drum_4_Release			Hold/Rel
+Map	device_encoder_5		Drum_5_Release			Hold/Rel
+Map	device_encoder_6		Drum_6_Release			Hold/Rel
+Map	device_encoder_7		Drum_7_Release			Hold/Rel
+Map	device_encoder_8		Drum_8_Release			Hold/Rel
+Map	fader_1		Drum_1_Hold			Hold/Rel
+Map	fader_2		Drum_2_Hold			Hold/Rel
+Map	fader_3		Drum_3_Hold			Hold/Rel
+Map	fader_4		Drum_4_Hold			Hold/Rel
+Map	fader_5		Drum_5_Hold			Hold/Rel
+Map	fader_6		Drum_6_Hold			Hold/Rel
+Map	fader_7		Drum_7_Hold			Hold/Rel
+Map	fader_8		Drum_8_Hold			Hold/Rel
+
+Scope	Propellerhead Software	se.propellerheads.UmpfRetroBeats
+Define Group	Page	Filter	Vol/Pan	Hold/Rel	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Umpf Retro Beats"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Filter
+Map	select_device_page_2		Page=Vol/Pan
+Map	select_device_page_3		Page=Hold/Rel
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Drum_1_Hi_Cut_Freq			Filter
+Map	device_encoder_2		Drum_2_Hi_Cut_Freq			Filter
+Map	device_encoder_3		Drum_3_Hi_Cut_Freq			Filter
+Map	device_encoder_4		Drum_4_Hi_Cut_Freq			Filter
+Map	device_encoder_5		Drum_5_Hi_Cut_Freq			Filter
+Map	device_encoder_6		Drum_6_Hi_Cut_Freq			Filter
+Map	device_encoder_7		Drum_7_Hi_Cut_Freq			Filter
+Map	device_encoder_8		Drum_8_Hi_Cut_Freq			Filter
+Map	fader_1		Drum_1_Lo_Cut_Freq			Filter
+Map	fader_2		Drum_2_Lo_Cut_Freq			Filter
+Map	fader_3		Drum_3_Lo_Cut_Freq			Filter
+Map	fader_4		Drum_4_Lo_Cut_Freq			Filter
+Map	fader_5		Drum_5_Lo_Cut_Freq			Filter
+Map	fader_6		Drum_6_Lo_Cut_Freq			Filter
+Map	fader_7		Drum_7_Lo_Cut_Freq			Filter
+Map	fader_8		Drum_8_Lo_Cut_Freq			Filter
+
+Map	device_encoder_1		Drum_1_Pan			Vol/Pan
+Map	device_encoder_2		Drum_2_Pan			Vol/Pan
+Map	device_encoder_3		Drum_3_Pan			Vol/Pan
+Map	device_encoder_4		Drum_4_Pan			Vol/Pan
+Map	device_encoder_5		Drum_5_Pan			Vol/Pan
+Map	device_encoder_6		Drum_6_Pan			Vol/Pan
+Map	device_encoder_7		Drum_7_Pan			Vol/Pan
+Map	device_encoder_8		Drum_8_Pan			Vol/Pan
+Map	fader_1		Drum_1_Volume			Vol/Pan
+Map	fader_2		Drum_2_Volume			Vol/Pan
+Map	fader_3		Drum_3_Volume			Vol/Pan
+Map	fader_4		Drum_4_Volume			Vol/Pan
+Map	fader_5		Drum_5_Volume			Vol/Pan
+Map	fader_6		Drum_6_Volume			Vol/Pan
+Map	fader_7		Drum_7_Volume			Vol/Pan
+Map	fader_8		Drum_8_Volume			Vol/Pan
+
+Map	device_encoder_1		Drum_1_Release			Hold/Rel
+Map	device_encoder_2		Drum_2_Release			Hold/Rel
+Map	device_encoder_3		Drum_3_Release			Hold/Rel
+Map	device_encoder_4		Drum_4_Release			Hold/Rel
+Map	device_encoder_5		Drum_5_Release			Hold/Rel
+Map	device_encoder_6		Drum_6_Release			Hold/Rel
+Map	device_encoder_7		Drum_7_Release			Hold/Rel
+Map	device_encoder_8		Drum_8_Release			Hold/Rel
+Map	fader_1		Drum_1_Hold			Hold/Rel
+Map	fader_2		Drum_2_Hold			Hold/Rel
+Map	fader_3		Drum_3_Hold			Hold/Rel
+Map	fader_4		Drum_4_Hold			Hold/Rel
+Map	fader_5		Drum_5_Hold			Hold/Rel
+Map	fader_6		Drum_6_Hold			Hold/Rel
+Map	fader_7		Drum_7_Hold			Hold/Rel
+Map	fader_8		Drum_8_Hold			Hold/Rel
 
 Scope	Propellerhead Software	se.propellerheads.BeatMap
 Define Group	Page	Map	Triggers	Notes	Mirror

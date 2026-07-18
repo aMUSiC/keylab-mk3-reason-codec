@@ -1,0 +1,162 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	Arturia
+Control Surface Model	KeyLab 61 mk3 DAW
+Map Version	1.0.0
+
+
+
+Scope	Propellerheads	Reason Document
+Define Group	Target	Mixer	Device
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	rew		Rewind
+Map	ffwd		Fast Forward
+Map	stop		Stop
+Map	play		Play
+Map	record		Record
+Map	loop		Loop On/Off
+Map	tap		Tap Tempo
+Map	metro		Click On/Off
+Map	save		Save
+Map	quantize		Auto-quantize
+Map	undo		Undo
+Map	redo		Redo
+Map	position		Bar Position	1
+Map	main_encoder_push		Return To Zero
+Map	encoder_9		Tempo BPM
+Map	select_target_mixer		Target=Mixer
+Map	select_target_device		Target=Device
+Map	target_track_delta		Target Track Delta
+Map	target_prev_track		Target Previous Track
+Map	target_next_track		Target Next Track
+Map	selected_track_name		Target Track Name
+Map	target_prev_patch		Select Prev Patch for Target Device
+Map	target_next_patch		Select Next Patch for Target Device
+Map	screen_button_5		Target Track Mute			Device
+Map	screen_button_6		Target Track Solo			Device
+Map	screen_button_7		Target Track Enable Automation Recording			Device
+Map	any_track_solo		Any Track Solo
+Map	target_mode		"transport"
+Map	device_name		"Transport"
+
+Scope	Propellerheads	Reason Master Section
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"master"
+Map	device_name		"Master Section"
+Map	focused_channel		Focused Channel
+Map	fader_9		Master Level
+
+Map	prev_bank_8		Previous 8 Remote Base Channel
+Map	next_bank_8		Next 8 Remote Base Channel
+
+Map	fader_1		Channel 1 Level
+Map	fader_2		Channel 2 Level
+Map	fader_3		Channel 3 Level
+Map	fader_4		Channel 4 Level
+Map	fader_5		Channel 5 Level
+Map	fader_6		Channel 6 Level
+Map	fader_7		Channel 7 Level
+Map	fader_8		Channel 8 Level
+
+Map	encoder_1		Channel 1 Pan
+Map	encoder_2		Channel 2 Pan
+Map	encoder_3		Channel 3 Pan
+Map	encoder_4		Channel 4 Pan
+Map	encoder_5		Channel 5 Pan
+Map	encoder_6		Channel 6 Pan
+Map	encoder_7		Channel 7 Pan
+Map	encoder_8		Channel 8 Pan
+
+Map	mixer_mute_1		Channel 1 Mute
+Map	mixer_mute_2		Channel 2 Mute
+Map	mixer_mute_3		Channel 3 Mute
+Map	mixer_mute_4		Channel 4 Mute
+Map	mixer_mute_5		Channel 5 Mute
+Map	mixer_mute_6		Channel 6 Mute
+Map	mixer_mute_7		Channel 7 Mute
+Map	mixer_mute_8		Channel 8 Mute
+
+Map	mixer_solo_1		Channel 1 Solo
+Map	mixer_solo_2		Channel 2 Solo
+Map	mixer_solo_3		Channel 3 Solo
+Map	mixer_solo_4		Channel 4 Solo
+Map	mixer_solo_5		Channel 5 Solo
+Map	mixer_solo_6		Channel 6 Solo
+Map	mixer_solo_7		Channel 7 Solo
+Map	mixer_solo_8		Channel 8 Solo
+
+Map	channel_name_1		Channel 1 Channel Name
+Map	channel_name_2		Channel 2 Channel Name
+Map	channel_name_3		Channel 3 Channel Name
+Map	channel_name_4		Channel 4 Channel Name
+Map	channel_name_5		Channel 5 Channel Name
+Map	channel_name_6		Channel 6 Channel Name
+Map	channel_name_7		Channel 7 Channel Name
+Map	channel_name_8		Channel 8 Channel Name
+
+Scope	Propellerheads	Reason Main Mixer Channel
+Define Group	Page	Fader	Sends	EQ	Dynamics	Input
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"mixer"
+Map	device_name		"Mixer"
+
+Map	select_mixer_page_fader		Page=Fader
+Map	select_mixer_page_sends		Page=Sends
+Map	select_mixer_page_eq		Page=EQ
+Map	select_mixer_page_dynamics		Page=Dynamics
+Map	select_mixer_page_input		Page=Input
+
+Map	mix_level		Level			Fader
+Map	mix_pan		Pan			Fader
+Map	mix_width		Width			Fader
+
+Map	send_level_1		FX1 Send Level			Sends
+Map	send_level_2		FX2 Send Level			Sends
+Map	send_level_3		FX3 Send Level			Sends
+Map	send_level_4		FX4 Send Level			Sends
+Map	send_level_5		FX5 Send Level			Sends
+Map	send_level_6		FX6 Send Level			Sends
+Map	send_level_7		FX7 Send Level			Sends
+Map	send_level_8		FX8 Send Level			Sends
+
+Map	send_on_1		FX1 Send On			Sends
+Map	send_on_2		FX2 Send On			Sends
+Map	send_on_3		FX3 Send On			Sends
+Map	send_on_4		FX4 Send On			Sends
+Map	send_on_5		FX5 Send On			Sends
+Map	send_on_6		FX6 Send On			Sends
+Map	send_on_7		FX7 Send On			Sends
+Map	send_on_8		FX8 Send On			Sends
+
+Map	eq_lpf_freq		LPF Frequency			EQ
+Map	eq_hpf_freq		HPF Frequency			EQ
+Map	eq_hf_gain		HF Gain			EQ
+Map	eq_hf_freq		HF Frequency			EQ
+Map	eq_hmf_gain		HMF Gain			EQ
+Map	eq_hmf_freq		HMF Frequency			EQ
+Map	eq_hmf_q		HMF Q			EQ
+Map	eq_lmf_gain		LMF Gain			EQ
+Map	eq_lmf_freq		LMF Frequency			EQ
+Map	eq_lmf_q		LMF Q			EQ
+
+Map	dyn_c_ratio		C Ratio			Dynamics
+Map	dyn_c_threshold		C Threshold			Dynamics
+Map	dyn_c_release		C Release			Dynamics
+Map	dyn_g_range		G Range			Dynamics
+Map	dyn_g_threshold		G Threshold			Dynamics
+Map	dyn_g_release		G Release			Dynamics
+Map	dyn_g_hold		G Hold			Dynamics
+
+Map	input_gain		Input Gain			Input
+
+Map	screen_button_5		Mute
+Map	screen_button_6		Solo
+
+
+
+// DEVICE_SCOPES_BEGIN
+
+// DEVICE_SCOPES_END

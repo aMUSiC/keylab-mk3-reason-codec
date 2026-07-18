@@ -1,0 +1,44 @@
+Scope	Propellerhead Software	se.propellerheads.Parsec
+Define Group	Page	EngineA	EngineB	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Parsec 2"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=EngineA
+Map	select_device_page_2		Page=EngineB
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		A Mod1 X			EngineA
+Map	device_encoder_2		A Mod1 Y			EngineA
+Map	device_encoder_3		A Mod2 X			EngineA
+Map	device_encoder_4		A Mod2 Y			EngineA
+Map	device_encoder_5		A Cutoff Slope			EngineA
+Map	device_encoder_6		A Cutoff Freq			EngineA
+Map	device_encoder_7		A Gen X			EngineA
+Map	device_encoder_8		Balance			EngineA
+Map	fader_1		Env1 Attack			EngineA
+Map	fader_2		Env1 Decay			EngineA
+Map	fader_3		Env1 Sustain			EngineA
+Map	fader_4		Env1 Release			EngineA
+Map	fader_5		Amp Attack			EngineA
+Map	fader_6		Amp Decay			EngineA
+Map	fader_7		Amp Sustain			EngineA
+Map	fader_8		Amp Release			EngineA
+
+Map	device_encoder_1		B Mod1 X			EngineB
+Map	device_encoder_2		B Mod1 Y			EngineB
+Map	device_encoder_3		B Mod2 X			EngineB
+Map	device_encoder_4		B Mod2 Y			EngineB
+Map	device_encoder_5		B Cutoff Slope			EngineB
+Map	device_encoder_6		B Cutoff Freq			EngineB
+Map	device_encoder_7		B Gen X			EngineB
+Map	fader_1		Env2 Attack			EngineB
+Map	fader_2		Env2 Decay			EngineB
+Map	fader_3		Env2 Sustain			EngineB
+Map	fader_4		Env2 Release			EngineB
+Map	fader_5		Env2 Delay			EngineB
+Map	fader_6		Env2 Hold			EngineB
+Map	fader_7		LFO1 Rate			EngineB
+Map	fader_8		Spread			EngineB

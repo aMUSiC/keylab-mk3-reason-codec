@@ -1,0 +1,63 @@
+Scope	Propellerhead Software	se.propellerheads.Umpf
+Define Group	Page	Filter	Vol/Pan	Hold/Rel	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Umpf Club Drums"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Filter
+Map	select_device_page_2		Page=Vol/Pan
+Map	select_device_page_3		Page=Hold/Rel
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Drum_1_Hi_Cut_Freq			Filter
+Map	device_encoder_2		Drum_2_Hi_Cut_Freq			Filter
+Map	device_encoder_3		Drum_3_Hi_Cut_Freq			Filter
+Map	device_encoder_4		Drum_4_Hi_Cut_Freq			Filter
+Map	device_encoder_5		Drum_5_Hi_Cut_Freq			Filter
+Map	device_encoder_6		Drum_6_Hi_Cut_Freq			Filter
+Map	device_encoder_7		Drum_7_Hi_Cut_Freq			Filter
+Map	device_encoder_8		Drum_8_Hi_Cut_Freq			Filter
+Map	fader_1		Drum_1_Lo_Cut_Freq			Filter
+Map	fader_2		Drum_2_Lo_Cut_Freq			Filter
+Map	fader_3		Drum_3_Lo_Cut_Freq			Filter
+Map	fader_4		Drum_4_Lo_Cut_Freq			Filter
+Map	fader_5		Drum_5_Lo_Cut_Freq			Filter
+Map	fader_6		Drum_6_Lo_Cut_Freq			Filter
+Map	fader_7		Drum_7_Lo_Cut_Freq			Filter
+Map	fader_8		Drum_8_Lo_Cut_Freq			Filter
+
+Map	device_encoder_1		Drum_1_Pan			Vol/Pan
+Map	device_encoder_2		Drum_2_Pan			Vol/Pan
+Map	device_encoder_3		Drum_3_Pan			Vol/Pan
+Map	device_encoder_4		Drum_4_Pan			Vol/Pan
+Map	device_encoder_5		Drum_5_Pan			Vol/Pan
+Map	device_encoder_6		Drum_6_Pan			Vol/Pan
+Map	device_encoder_7		Drum_7_Pan			Vol/Pan
+Map	device_encoder_8		Drum_8_Pan			Vol/Pan
+Map	fader_1		Drum_1_Volume			Vol/Pan
+Map	fader_2		Drum_2_Volume			Vol/Pan
+Map	fader_3		Drum_3_Volume			Vol/Pan
+Map	fader_4		Drum_4_Volume			Vol/Pan
+Map	fader_5		Drum_5_Volume			Vol/Pan
+Map	fader_6		Drum_6_Volume			Vol/Pan
+Map	fader_7		Drum_7_Volume			Vol/Pan
+Map	fader_8		Drum_8_Volume			Vol/Pan
+
+Map	device_encoder_1		Drum_1_Release			Hold/Rel
+Map	device_encoder_2		Drum_2_Release			Hold/Rel
+Map	device_encoder_3		Drum_3_Release			Hold/Rel
+Map	device_encoder_4		Drum_4_Release			Hold/Rel
+Map	device_encoder_5		Drum_5_Release			Hold/Rel
+Map	device_encoder_6		Drum_6_Release			Hold/Rel
+Map	device_encoder_7		Drum_7_Release			Hold/Rel
+Map	device_encoder_8		Drum_8_Release			Hold/Rel
+Map	fader_1		Drum_1_Hold			Hold/Rel
+Map	fader_2		Drum_2_Hold			Hold/Rel
+Map	fader_3		Drum_3_Hold			Hold/Rel
+Map	fader_4		Drum_4_Hold			Hold/Rel
+Map	fader_5		Drum_5_Hold			Hold/Rel
+Map	fader_6		Drum_6_Hold			Hold/Rel
+Map	fader_7		Drum_7_Hold			Hold/Rel
+Map	fader_8		Drum_8_Hold			Hold/Rel

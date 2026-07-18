@@ -1,0 +1,29 @@
+Scope	Propellerhead Software	se.propellerheads.Objekt
+Define Group	Page	Main	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Objekt"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Impact Level			Main
+Map	device_encoder_2		Impact Freq			Main
+Map	device_encoder_3		Impact Hardness			Main
+Map	device_encoder_4		Noise Level			Main
+Map	device_encoder_5		Noise Rate			Main
+Map	device_encoder_6		Noise Type			Main
+Map	device_encoder_7		Modal Decay			Main
+Map	device_encoder_8		Modal Mix Level			Main
+Map	fader_1		Obj 1 Decay			Main
+Map	fader_2		Obj 1 Damping Hi Freq			Main
+Map	fader_3		Obj 1 Damping Hi Slope			Main
+Map	fader_4		Obj 1 Mix Level			Main
+Map	fader_5		Obj 2 Decay			Main
+Map	fader_6		Obj 2 Damping Hi Freq			Main
+Map	fader_7		Obj 2 Damping Hi Slope			Main
+Map	fader_8		Obj 2 Mix Level			Main
+
+Map	fader_9		Master Volume

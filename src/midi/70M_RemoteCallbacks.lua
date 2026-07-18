@@ -5,13 +5,13 @@ end
 
 function remote_probe(manufacturer, model, prober)
 	assert(manufacturer == "Arturia")
-	assert(model == "KeyLab 88 mk3 MIDI")
+	assert(model == "KeyLab 88 mk3 MIDI" or model == "KeyLab 61 mk3 MIDI")
 
 	local request_events = {
 		remote.make_midi("f0 7e 7f 06 01 f7")
 	}
 
-	local response_mask = "F0 7E ?? 06 02 00 20 6B 02 00 0A 08 76 01 02 01 F7"
+	local response_mask = "f0 7e ?? 06 02 00 20 6b 02 00 0a 08 7f 7f 7f 7f f7"
 
 	local function match_events(mask, events)
 		for _, event in ipairs(events) do

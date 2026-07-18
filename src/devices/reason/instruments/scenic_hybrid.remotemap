@@ -1,0 +1,97 @@
+Scope	Propellerhead Software	se.propellerheads.ScenicHybrid
+Define Group	Page	EngineA	EngineB	FilterA	FilterB	ReverbA	ReverbB	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Scenic Hybrid"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=EngineA
+Map	select_device_page_2		Page=EngineB
+Map	select_device_page_3		Page=FilterA
+Map	select_device_page_4		Page=FilterB
+Map	select_device_page_5		Page=ReverbA
+Map	select_device_page_6		Page=ReverbB
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_5		Macro1			EngineA
+Map	device_encoder_6		Macro2			EngineA
+Map	device_encoder_7		Macro3			EngineA
+Map	device_encoder_8		MasterFX_Volume			EngineA
+Map	device_encoder_1		EA_Start_Pos			EngineA
+Map	device_encoder_2		EA_Granular_Rate			EngineA
+Map	device_encoder_3		EA_Granular_Size			EngineA
+Map	device_encoder_4		EA_Frequency			EngineA
+Map	fader_1		EA_AmpEnv_Attack			EngineA
+Map	fader_2		EA_AmpEnv_Decay			EngineA
+Map	fader_3		EA_AmpEnv_Sustain			EngineA
+Map	fader_4		EA_AmpEnv_Release			EngineA
+Map	fader_5		EA_FilterEnv_Attack			EngineA
+Map	fader_6		EA_FilterEnv_Decay			EngineA
+Map	fader_7		EA_FilterEnv_Sustain			EngineA
+Map	fader_8		EA_FilterEnv_Release			EngineA
+
+Map	device_encoder_1		EB_Start_Pos			EngineB
+Map	device_encoder_2		EB_Granular_Rate			EngineB
+Map	device_encoder_3		EB_Granular_Size			EngineB
+Map	device_encoder_4		EB_Frequency			EngineB
+Map	fader_1		EB_AmpEnv_Attack			EngineB
+Map	fader_2		EB_AmpEnv_Decay			EngineB
+Map	fader_3		EB_AmpEnv_Sustain			EngineB
+Map	fader_4		EB_AmpEnv_Release			EngineB
+Map	fader_5		EB_FilterEnv_Attack			EngineB
+Map	fader_6		EB_FilterEnv_Decay			EngineB
+Map	fader_7		EB_FilterEnv_Sustain			EngineB
+Map	fader_8		EB_FilterEnv_Release			EngineB
+
+Map	device_encoder_1		EA_InsertFX_Chorus_Rate			FilterA
+Map	device_encoder_2		EA_InsertFX_Chorus_Depth			FilterA
+Map	device_encoder_3		EA_InsertFX_Chorus_Man			FilterA
+Map	device_encoder_4		EA_InsertFX_Chorus_Mix			FilterA
+Map	fader_1		EA_InsertFX_Phaser_Rate			FilterA
+Map	fader_2		EA_InsertFX_Phaser_Feedback			FilterA
+Map	fader_3		EA_InsertFX_Phaser_Mix			FilterA
+Map	fader_4		EA_InsertFX_Sat_Drive			FilterA
+Map	fader_5		EA_InsertFX_Sat_Density			FilterA
+Map	fader_6		EA_InsertFX_TS_Low			FilterA
+Map	fader_7		EA_InsertFX_TS_Mid			FilterA
+Map	fader_8		EA_InsertFX_TS_High			FilterA
+
+Map	device_encoder_1		EB_InsertFX_Chorus_Rate			FilterB
+Map	device_encoder_2		EB_InsertFX_Chorus_Depth			FilterB
+Map	device_encoder_3		EB_InsertFX_Chorus_Man			FilterB
+Map	device_encoder_4		EB_InsertFX_Chorus_Mix			FilterB
+Map	fader_1		EB_InsertFX_Phaser_Rate			FilterB
+Map	fader_2		EB_InsertFX_Phaser_Feedback			FilterB
+Map	fader_3		EB_InsertFX_Phaser_Mix			FilterB
+Map	fader_4		EB_InsertFX_Sat_Drive			FilterB
+Map	fader_5		EB_InsertFX_Sat_Density			FilterB
+Map	fader_6		EB_InsertFX_TS_Low			FilterB
+Map	fader_7		EB_InsertFX_TS_Mid			FilterB
+Map	fader_8		EB_InsertFX_TS_High			FilterB
+
+Map	device_encoder_1		EA_Echo_Synced_Time			ReverbA
+Map	device_encoder_2		EA_Echo_Flutter			ReverbA
+Map	device_encoder_3		EA_Reverb_Time			ReverbA
+Map	device_encoder_4		EA_Reverb_Pre_Delay			ReverbA
+Map	fader_1		EA_Echo_Low_Damping			ReverbA
+Map	fader_2		EA_Echo_High_Damping			ReverbA
+Map	fader_3		EA_Echo_Feedback			ReverbA
+Map	fader_4		EA_Echo_Saturation			ReverbA
+Map	fader_5		EA_Reverb_Low_Damping			ReverbA
+Map	fader_6		EA_Reverb_Damping			ReverbA
+Map	fader_7		EA_Echo_Level			ReverbA
+Map	fader_8		EA_Reverb_Level			ReverbA
+
+Map	device_encoder_1		EB_Echo_Synced_Time			ReverbB
+Map	device_encoder_2		EB_Echo_Flutter			ReverbB
+Map	device_encoder_3		EB_Reverb_Time			ReverbB
+Map	device_encoder_4		EB_Reverb_Pre_Delay			ReverbB
+Map	fader_1		EB_Echo_Low_Damping			ReverbB
+Map	fader_2		EB_Echo_High_Damping			ReverbB
+Map	fader_3		EB_Echo_Feedback			ReverbB
+Map	fader_4		EB_Echo_Saturation			ReverbB
+Map	fader_5		EB_Reverb_Low_Damping			ReverbB
+Map	fader_6		EB_Reverb_Damping			ReverbB
+Map	fader_7		EB_Echo_Level			ReverbB
+Map	fader_8		EB_Reverb_Level			ReverbB

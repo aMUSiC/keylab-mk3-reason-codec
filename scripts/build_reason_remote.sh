@@ -9,13 +9,13 @@ ensure_dir() { mkdir -p "$1"; }
 
 write_text_file() {
   local path="$1"
-  python3 - "$path" <<'PY'
+  python3 -c '
 import sys, pathlib
 path = pathlib.Path(sys.argv[1])
 content = sys.stdin.read()
 path.parent.mkdir(parents=True, exist_ok=True)
 path.write_text(content, encoding="utf-8", newline="")
-PY
+' "$path"
 }
 
 get_device_fragments() {
@@ -195,5 +195,7 @@ deploy_all() {
 }
 
 build_one_codec "./src/daw" "./dist/Remote/Codecs/Lua Codecs/Arturia/KeyLab 88 mk3 DAW.lua" "./src/daw/KeyLab 88 mk3 DAW.base.remotemap" "./dist/Remote/Maps/Arturia/KeyLab 88 mk3 DAW.remotemap" "false"
+build_one_codec "./src/daw" "./dist/Remote/Codecs/Lua Codecs/Arturia/KeyLab 61 mk3 DAW.lua" "./src/daw/KeyLab 61 mk3 DAW.base.remotemap" "./dist/Remote/Maps/Arturia/KeyLab 61 mk3 DAW.remotemap" "false"
 build_one_codec "./src/midi" "./dist/Remote/Codecs/Lua Codecs/Arturia/KeyLab 88 mk3 MIDI.lua" "" "" "true"
+build_one_codec "./src/midi" "./dist/Remote/Codecs/Lua Codecs/Arturia/KeyLab 61 mk3 MIDI.lua" "" "" "true"
 deploy_all

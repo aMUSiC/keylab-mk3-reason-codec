@@ -1,0 +1,16 @@
+version={1,0,0}
+
+function remote_supported_control_surfaces()
+	local surfaces = {
+		{
+			manufacturer="Arturia", model="KeyLab 61 mk3 DAW",
+			source="KeyLab 61 mk3 DAW.lua", picture="KeyLab 61 mk3 DAW.png",
+			in_ports={{description="In Port"}},
+			out_ports={{description="Out Port"}},
+			has_keyboard=false,
+			setup_info_text="DAW Control surface for the KeyLab 61 mk3 from Arturia (v1.0)",
+			setup_user_action_text="For proper mixer control, you need to lock 'Arturia KeyLab 61mk3 DAW to the Master Section' (right click on the Master Section in the Rack or the Sequencer)"
+		},
+	}
+	return surfaces
+end

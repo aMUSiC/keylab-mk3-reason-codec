@@ -1,0 +1,37 @@
+Scope	Propellerhead Software	se.propellerheads.RadicalKeys
+Define Group	Page	Main	FX	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Radical Keys"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Main
+Map	select_device_page_2		Page=FX
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_1		Character			Main
+Map	device_encoder_2		Instrument Blend			Main
+Map	device_encoder_3		Master Volume			Main
+Map	device_encoder_4		Vel Resp Low			Main
+Map	device_encoder_5		Vel Resp Curve			Main
+Map	device_encoder_6		Vel Resp High			Main
+Map	device_encoder_7		Tune			Main
+Map	device_encoder_8		Tune Drift			Main
+Map	fader_1		Overdrive Drive			Main
+Map	fader_2		Overdrive Presence			Main
+Map	fader_3		EQ Lo Gain			Main
+Map	fader_4		EQ Mid Gain			Main
+Map	fader_5		EQ Hi Gain			Main
+Map	fader_6		Chorus Intensity			Main
+Map	fader_7		Ambience Level			Main
+Map	fader_8		Ambience Type			Main
+
+Map	device_encoder_1		Symp Res Level			FX
+Map	device_encoder_2		Symp Res Release			FX
+Map	device_encoder_3		Env Attack			FX
+Map	device_encoder_4		Env Decay Curve			FX
+Map	device_encoder_5		Env Release			FX
+Map	device_encoder_6		Key Down Level			FX
+Map	device_encoder_7		Key Up Level			FX
+Map	device_encoder_8		Pedal Level			FX

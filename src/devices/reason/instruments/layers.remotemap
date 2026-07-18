@@ -1,0 +1,78 @@
+Scope	Propellerhead Software	se.propellerheads.layers
+Define Group	Page	LayerA	LayerB	LayerC	LayerD	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Layers"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=LayerA
+Map	select_device_page_2		Page=LayerB
+Map	select_device_page_3		Page=LayerC
+Map	select_device_page_4		Page=LayerD
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_8		Main_Volume			LayerA
+Map	device_encoder_1		LA_Filter_Cutoff			LayerA
+Map	device_encoder_2		LA_Filter_Env			LayerA
+Map	device_encoder_3		LA_Filter_LFO1			LayerA
+Map	device_encoder_4		LA_Filter_LFO2			LayerA
+Map	device_encoder_5		LA_Amp_LFO1			LayerA
+Map	device_encoder_6		LA_Amp_LFO2			LayerA
+Map	device_encoder_7		LA_Volume			LayerA
+Map	fader_1		LA_Amp_Attack			LayerA
+Map	fader_2		LA_Amp_Decay			LayerA
+Map	fader_3		LA_Amp_Sustain			LayerA
+Map	fader_4		LA_Amp_Release			LayerA
+Map	fader_5		LA_Filter_Attack			LayerA
+Map	fader_6		LA_Filter_Decay			LayerA
+Map	fader_7		LA_Filter_Sustain			LayerA
+Map	fader_8		LA_Filter_release			LayerA
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerB
+Map	device_encoder_2		LA_Filter_Env			LayerB
+Map	device_encoder_3		LA_Filter_LFO1			LayerB
+Map	device_encoder_4		LA_Filter_LFO2			LayerB
+Map	device_encoder_5		LA_Amp_LFO1			LayerB
+Map	device_encoder_6		LA_Amp_LFO2			LayerB
+Map	device_encoder_7		LA_Volume			LayerB
+Map	fader_1		LA_Amp_Attack			LayerB
+Map	fader_2		LA_Amp_Decay			LayerB
+Map	fader_3		LA_Amp_Sustain			LayerB
+Map	fader_4		LA_Amp_Release			LayerB
+Map	fader_5		LA_Filter_Attack			LayerB
+Map	fader_6		LA_Filter_Decay			LayerB
+Map	fader_7		LA_Filter_Sustain			LayerB
+Map	fader_8		LA_Filter_release			LayerB
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerC
+Map	device_encoder_2		LA_Filter_Env			LayerC
+Map	device_encoder_3		LA_Filter_LFO1			LayerC
+Map	device_encoder_4		LA_Filter_LFO2			LayerC
+Map	device_encoder_5		LA_Amp_LFO1			LayerC
+Map	device_encoder_6		LA_Amp_LFO2			LayerC
+Map	device_encoder_7		LA_Volume			LayerC
+Map	fader_1		LA_Amp_Attack			LayerC
+Map	fader_2		LA_Amp_Decay			LayerC
+Map	fader_3		LA_Amp_Sustain			LayerC
+Map	fader_4		LA_Amp_Release			LayerC
+Map	fader_5		LA_Filter_Attack			LayerC
+Map	fader_6		LA_Filter_Decay			LayerC
+Map	fader_7		LA_Filter_Sustain			LayerC
+Map	fader_8		LA_Filter_release			LayerC
+
+Map	device_encoder_1		LA_Filter_Cutoff			LayerD
+Map	device_encoder_2		LA_Filter_Env			LayerD
+Map	device_encoder_3		LA_Filter_LFO1			LayerD
+Map	device_encoder_4		LA_Filter_LFO2			LayerD
+Map	device_encoder_5		LA_Amp_LFO1			LayerD
+Map	device_encoder_6		LA_Amp_LFO2			LayerD
+Map	device_encoder_7		LA_Volume			LayerD
+Map	fader_1		LA_Amp_Attack			LayerD
+Map	fader_2		LA_Amp_Decay			LayerD
+Map	fader_3		LA_Amp_Sustain			LayerD
+Map	fader_4		LA_Amp_Release			LayerD
+Map	fader_5		LA_Filter_Attack			LayerD
+Map	fader_6		LA_Filter_Decay			LayerD
+Map	fader_7		LA_Filter_Sustain			LayerD
+Map	fader_8		LA_Filter_release			LayerD

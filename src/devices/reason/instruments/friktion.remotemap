@@ -1,0 +1,36 @@
+Scope	Propellerhead Software	se.propellerheads.Friktion
+Define Group	Page	Bow	Pluck	Inactive
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Group
+
+Map	target_mode		"device"
+Map	device_name		"Friktion"
+Map	device_icon		"CIRCLE_KEYS"
+
+Map	select_device_page_1		Page=Bow
+Map	select_device_page_2		Page=Pluck
+Map	select_device_page_inactive		Page=Inactive
+
+Map	device_encoder_3		Bow Accent			Bow
+Map	device_encoder_4		Bow Pressure			Bow
+Map	device_encoder_5		Bow Position			Bow
+Map	device_encoder_6		Bow Noise			Bow
+Map	device_encoder_1		Vibrato Rate			Bow
+Map	device_encoder_2		Vibrato Amount			Bow
+Map	device_encoder_7		String Decay			Bow
+Map	device_encoder_8		Master Level			Bow
+Map	fader_1		Reverb Level			Bow
+Map	fader_2		Reverb Decay			Bow
+Map	fader_3		Reverb Early Reflections			Bow
+Map	fader_4		Stereo Image			Bow
+Map	fader_5		EQ Lo Gain			Bow
+Map	fader_6		EQ Hi Gain			Bow
+Map	fader_7		EQ Parametric Gain			Bow
+Map	fader_8		EQ Parametric Freq			Bow
+
+Map	device_encoder_1		Pluck Level			Pluck
+Map	device_encoder_2		Pluck Noise			Pluck
+Map	device_encoder_3		Harmonics Position			Pluck
+Map	device_encoder_4		Harmonics Touch			Pluck
+Map	device_encoder_5		Resonator Size			Pluck
+Map	device_encoder_6		Resonator Smear			Pluck
+Map	device_encoder_7		Resonator Direct			Pluck
